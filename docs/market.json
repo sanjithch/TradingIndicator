@@ -1,42 +1,42 @@
 {
-  "fetched_at": "2026-12-01T00:35:22.012034+00:00",
+  "fetched_at": "2026-12-02T09:41:38.841170+00:00",
   "oil": [
     {
       "symbol": "CL=F",
       "label": "WTI crude",
-      "price": 82.39,
-      "prev_close": 82.4,
-      "change": -0.010000000000005116,
-      "change_pct": -0.012135922330103296,
-      "as_of": "2026-12-01T00:25:09+00:00"
+      "price": 87.17,
+      "prev_close": 86.41,
+      "change": 0.7600000000000051,
+      "change_pct": 0.8795278324268084,
+      "as_of": "2026-12-02T09:31:31+00:00"
     },
     {
       "symbol": "BZ=F",
       "label": "Brent crude",
-      "price": 88.0,
-      "prev_close": 87.96,
-      "change": 0.04000000000000625,
-      "change_pct": 0.045475216007283145,
-      "as_of": "2026-11-30T23:18:56+00:00"
+      "price": 95.87,
+      "prev_close": 94.79,
+      "change": 1.0799999999999983,
+      "change_pct": 1.1393606920561221,
+      "as_of": "2026-12-02T09:31:27+00:00"
     }
   ],
   "voo": {
     "symbol": "VOO",
     "label": "VOO (S&P 500)",
-    "price": 672.84,
-    "prev_close": 669.79,
-    "change": 3.050000000000068,
-    "change_pct": 0.4553666074441345,
-    "as_of": "2026-11-30T21:00:00+00:00"
+    "price": 679.33,
+    "prev_close": 672.84,
+    "change": 6.490000000000009,
+    "change_pct": 0.9645680993995613,
+    "as_of": "2026-12-01T21:00:00+00:00"
   },
   "yield_10y_intraday": {
     "symbol": "^TNX",
     "label": "10Y (intraday)",
-    "price": 4.923,
-    "prev_close": 4.936,
-    "change": -0.0129999999999999,
-    "change_pct": -0.2633711507293335,
-    "as_of": "2026-11-30T19:59:53+00:00"
+    "price": 5.054,
+    "prev_close": 4.923,
+    "change": 0.13100000000000023,
+    "change_pct": 2.6609790777980953,
+    "as_of": "2026-12-01T19:59:55+00:00"
   },
   "treasury": {
     "as_of": "2026-11-30",
@@ -73,7 +73,8 @@
         "change_bp": -2.0
       }
     ],
-    "spread_2s10s_bp": 19.0
+    "spread_2s10s_bp": 19.0,
+    "stale": true
   },
   "signal": {
     "state": "NEUTRAL",
@@ -131,7 +132,10 @@
       },
       "generated_at": "2026-10-12",
       "sources": "VOO adjusted close (Yahoo); WTI spot DCOILWTICO and 10Y DGS10 (FRED)"
-    }
+    },
+    "stale": true
   },
-  "errors": []
+  "errors": [
+    "treasury: GET failed for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv: HTTP Error 404: Not Found"
+  ]
 }
