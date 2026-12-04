@@ -1,101 +1,100 @@
 {
-  "fetched_at": "2026-12-03T14:04:16.613930+00:00",
+  "fetched_at": "2026-12-04T08:39:44.114073+00:00",
   "oil": [
     {
       "symbol": "CL=F",
       "label": "WTI crude",
-      "price": 85.2,
-      "prev_close": 86.99,
-      "change": -1.789999999999992,
-      "change_pct": -2.057707782503727,
-      "as_of": "2026-12-03T13:54:08+00:00"
+      "price": 83.03,
+      "prev_close": 84.36,
+      "change": -1.3299999999999983,
+      "change_pct": -1.5765765765765747,
+      "as_of": "2026-12-04T08:29:40+00:00"
     },
     {
       "symbol": "BZ=F",
       "label": "Brent crude",
-      "price": 90.74,
-      "prev_close": 92.66,
-      "change": -1.9200000000000017,
-      "change_pct": -2.0720915173753527,
-      "as_of": "2026-12-03T13:53:51+00:00"
+      "price": 88.76,
+      "prev_close": 90.27,
+      "change": -1.509999999999991,
+      "change_pct": -1.672759499279928,
+      "as_of": "2026-12-04T08:29:36+00:00"
     }
   ],
   "voo": {
     "symbol": "VOO",
     "label": "VOO (S&P 500)",
-    "price": 679.17,
-    "prev_close": 679.33,
-    "change": -0.16000000000008185,
-    "change_pct": -0.02355261802070891,
-    "as_of": "2026-12-02T21:00:00+00:00"
+    "price": 679.48,
+    "prev_close": 679.17,
+    "change": 0.3100000000000591,
+    "change_pct": 0.0456439477597743,
+    "as_of": "2026-12-03T21:00:00+00:00"
   },
   "yield_10y_intraday": {
     "symbol": "^TNX",
     "label": "10Y (intraday)",
-    "price": 5.032,
+    "price": 5.0759997,
     "prev_close": 5.0759997,
-    "change": -0.04399969999999964,
-    "change_pct": -0.8668184121445013,
-    "as_of": "2026-12-03T13:49:15+00:00"
+    "change": 0.0,
+    "change_pct": 0.0,
+    "as_of": "2026-12-03T19:59:55+00:00"
   },
   "treasury": {
-    "as_of": "2026-11-30",
-    "prior_as_of": "2026-11-27",
+    "as_of": "2026-12-03",
+    "prior_as_of": "2026-12-02",
     "curve": [
       {
         "maturity": "3M",
-        "rate": 4.32,
-        "prior": 4.35,
-        "change_bp": -3.0
+        "rate": 4.34,
+        "prior": 4.33,
+        "change_bp": 1.0
       },
       {
         "maturity": "2Y",
-        "rate": 4.74,
-        "prior": 4.69,
-        "change_bp": 5.0
+        "rate": 4.86,
+        "prior": 4.86,
+        "change_bp": 0.0
       },
       {
         "maturity": "5Y",
-        "rate": 4.76,
-        "prior": 4.74,
-        "change_bp": 2.0
+        "rate": 4.92,
+        "prior": 4.91,
+        "change_bp": 1.0
       },
       {
         "maturity": "10Y",
-        "rate": 4.93,
-        "prior": 4.94,
-        "change_bp": -1.0
+        "rate": 5.08,
+        "prior": 5.07,
+        "change_bp": 1.0
       },
       {
         "maturity": "30Y",
-        "rate": 5.31,
-        "prior": 5.33,
-        "change_bp": -2.0
+        "rate": 5.42,
+        "prior": 5.42,
+        "change_bp": 0.0
       }
     ],
-    "spread_2s10s_bp": 19.0,
-    "stale": true
+    "spread_2s10s_bp": 22.0
   },
   "signal": {
     "state": "NEUTRAL",
     "score": 0,
-    "wti_20d_pct": -20.441133791235377,
-    "y10_20d_bp": -5.000000000000071,
+    "wti_20d_pct": -13.332000799520294,
+    "y10_20d_bp": 12.99999999999999,
     "components": [
       {
         "name": "10Y momentum",
         "points": 0,
-        "note": "10Y -5 bp in 20d (inside +/-30 bp)"
+        "note": "10Y +13 bp in 20d (inside +/-30 bp)"
       },
       {
         "name": "Oil + rates",
         "points": 0,
-        "note": "WTI -20% in 20d (no oil + rates headwind)"
+        "note": "WTI -13% in 20d (no oil + rates headwind)"
       }
     ],
     "as_of": {
-      "y10": "2026-11-30",
-      "wti": "2026-11-24"
+      "y10": "2026-12-03",
+      "wti": "2026-12-01"
     },
     "calibration": {
       "horizon_days": 20,
@@ -132,10 +131,7 @@
       },
       "generated_at": "2026-10-12",
       "sources": "VOO adjusted close (Yahoo); WTI spot DCOILWTICO and 10Y DGS10 (FRED)"
-    },
-    "stale": true
+    }
   },
-  "errors": [
-    "treasury: GET failed for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv: HTTP Error 404: Not Found"
-  ]
+  "errors": []
 }
