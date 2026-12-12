@@ -1,100 +1,100 @@
 {
-  "fetched_at": "2026-12-11T04:57:35.158320+00:00",
+  "fetched_at": "2026-12-12T04:43:58.380292+00:00",
   "oil": [
     {
       "symbol": "CL=F",
       "label": "WTI crude",
-      "price": 79.77,
+      "price": 76.95,
       "prev_close": 81.91,
-      "change": -2.1400000000000006,
-      "change_pct": -2.6126236112806747,
-      "as_of": "2026-12-11T04:47:32+00:00"
+      "change": -4.959999999999994,
+      "change_pct": -6.0554266878280965,
+      "as_of": "2026-12-11T21:59:58+00:00"
     },
     {
       "symbol": "BZ=F",
       "label": "Brent crude",
-      "price": 88.02,
-      "prev_close": 90.18,
-      "change": -2.160000000000011,
-      "change_pct": -2.395209580838335,
-      "as_of": "2026-12-11T04:47:31+00:00"
+      "price": 82.74,
+      "prev_close": 88.17,
+      "change": -5.430000000000007,
+      "change_pct": -6.158557332426002,
+      "as_of": "2026-12-11T21:59:33+00:00"
     }
   ],
   "voo": {
     "symbol": "VOO",
     "label": "VOO (S&P 500)",
-    "price": 646.73,
-    "prev_close": 666.08,
-    "change": -19.350000000000023,
-    "change_pct": -2.9050564496757176,
-    "as_of": "2026-12-10T21:00:00+00:00"
+    "price": 648.43,
+    "prev_close": 646.73,
+    "change": 1.6999999999999318,
+    "change_pct": 0.2628608538338923,
+    "as_of": "2026-12-11T21:00:00+00:00"
   },
   "yield_10y_intraday": {
     "symbol": "^TNX",
     "label": "10Y (intraday)",
-    "price": 4.929,
-    "prev_close": 4.937,
-    "change": -0.008000000000000007,
-    "change_pct": -0.1620417257443793,
-    "as_of": "2026-12-10T19:59:56+00:00"
+    "price": 4.883,
+    "prev_close": 4.929,
+    "change": -0.04600000000000026,
+    "change_pct": -0.933252180969776,
+    "as_of": "2026-12-11T19:59:55+00:00"
   },
   "treasury": {
-    "as_of": "2026-12-10",
-    "prior_as_of": "2026-12-09",
+    "as_of": "2026-12-11",
+    "prior_as_of": "2026-12-10",
     "curve": [
       {
         "maturity": "3M",
-        "rate": 4.36,
-        "prior": 4.38,
-        "change_bp": -2.0
-      },
-      {
-        "maturity": "2Y",
-        "rate": 4.78,
-        "prior": 4.78,
-        "change_bp": 0.0
-      },
-      {
-        "maturity": "5Y",
-        "rate": 4.78,
-        "prior": 4.78,
-        "change_bp": 0.0
-      },
-      {
-        "maturity": "10Y",
-        "rate": 4.93,
-        "prior": 4.92,
+        "rate": 4.37,
+        "prior": 4.36,
         "change_bp": 1.0
       },
       {
+        "maturity": "2Y",
+        "rate": 4.74,
+        "prior": 4.78,
+        "change_bp": -4.0
+      },
+      {
+        "maturity": "5Y",
+        "rate": 4.73,
+        "prior": 4.78,
+        "change_bp": -5.0
+      },
+      {
+        "maturity": "10Y",
+        "rate": 4.88,
+        "prior": 4.93,
+        "change_bp": -5.0
+      },
+      {
         "maturity": "30Y",
-        "rate": 5.3,
-        "prior": 5.31,
-        "change_bp": -1.0
+        "rate": 5.26,
+        "prior": 5.3,
+        "change_bp": -4.0
       }
     ],
-    "spread_2s10s_bp": 15.0
+    "spread_2s10s_bp": 14.0
   },
   "signal": {
     "state": "NEUTRAL",
     "score": 0,
-    "wti_20d_pct": -6.847345132743376,
-    "y10_20d_bp": -5.000000000000071,
+    "wti_20d_pct": null,
+    "y10_20d_bp": -21.999999999999975,
     "components": [
       {
         "name": "10Y momentum",
         "points": 0,
-        "note": "10Y -5 bp in 20d (inside +/-30 bp)"
+        "note": "10Y -22 bp in 20d (inside +/-30 bp)"
       },
       {
         "name": "Oil + rates",
         "points": 0,
-        "note": "WTI -7% in 20d (no oil + rates headwind)"
+        "note": "WTI 20d change unavailable"
       }
     ],
     "as_of": {
-      "y10": "2026-12-10",
-      "wti": "2026-12-08"
+      "y10": "2026-12-11",
+      "wti": null
     },
     "calibration": {
       "horizon_days": 20,
@@ -133,5 +133,7 @@
       "sources": "VOO adjusted close (Yahoo); WTI spot DCOILWTICO and 10Y DGS10 (FRED)"
     }
   },
-  "errors": []
+  "errors": [
+    "fred_wti: GET failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2026-08-14: The read operation timed out"
+  ]
 }
