@@ -1,23 +1,23 @@
 {
-  "run_timestamp": "2026-12-16T09:39:01.567522+00:00",
+  "run_timestamp": "2026-12-16T20:41:34.898974+00:00",
   "symbols": [
     {
       "symbol": "RGTI",
-      "current_price": 10.675,
-      "nearest_support": 10.633163511368634,
-      "nearest_resist": 10.95447484871911,
-      "pct_to_support": 0.003934528852738533,
-      "pct_to_resist": 0.02551239129019391,
-      "signal": "BUY_ZONE",
+      "current_price": 10.435,
+      "nearest_support": 9.847329057031898,
+      "nearest_resist": 10.967722573258499,
+      "pct_to_support": 0.05967820711225769,
+      "pct_to_resist": 0.048571849780134145,
+      "signal": "NEUTRAL",
       "suggested_strike": 11.0,
       "levels": [
         {
-          "price": 10.633163511368634,
-          "level_type": "support",
-          "touch_count": 6,
-          "last_touch": "2026-12-09T17:30:00+00:00",
-          "in_hvn": false,
-          "score": 19.951327134989562
+          "price": 10.967722573258499,
+          "level_type": "resistance",
+          "touch_count": 5,
+          "last_touch": "2026-12-16T14:30:00+00:00",
+          "in_hvn": true,
+          "score": 19.0
         },
         {
           "price": 11.646640540650242,
@@ -25,7 +25,7 @@
           "touch_count": 4,
           "last_touch": "2026-12-10T14:45:00+00:00",
           "in_hvn": false,
-          "score": 13.977084710747139
+          "score": 13.963698924660607
         },
         {
           "price": 12.114016012773373,
@@ -33,15 +33,7 @@
           "touch_count": 4,
           "last_touch": "2026-12-03T20:45:00+00:00",
           "in_hvn": false,
-          "score": 13.780721074383502
-        },
-        {
-          "price": 10.95447484871911,
-          "level_type": "resistance",
-          "touch_count": 3,
-          "last_touch": "2026-12-10T20:30:00+00:00",
-          "in_hvn": true,
-          "score": 12.984054407716835
+          "score": 13.76733528829697
         },
         {
           "price": 8.232361410964726,
@@ -49,7 +41,7 @@
           "touch_count": 3,
           "last_touch": "2026-11-23T16:45:00+00:00",
           "in_hvn": false,
-          "score": 10.484963498625927
+          "score": 10.471577712539395
         },
         {
           "price": 8.312639249425203,
@@ -57,17 +49,25 @@
           "touch_count": 3,
           "last_touch": "2026-11-18T21:00:00+00:00",
           "in_hvn": false,
-          "score": 10.344660468322896
+          "score": 10.331274682236364
+        },
+        {
+          "price": 9.847329057031898,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-15T15:15:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
         }
       ]
     },
     {
       "symbol": "IONQ",
-      "current_price": 29.78,
-      "nearest_support": 28.308234555984555,
+      "current_price": 29.925,
+      "nearest_support": 28.947781586891836,
       "nearest_resist": 30.05905032099086,
-      "pct_to_support": 0.05199071814615528,
-      "pct_to_resist": 0.009283404432640772,
+      "pct_to_support": 0.03375797244341066,
+      "pct_to_resist": 0.004459566072759421,
       "signal": "CALL_ZONE",
       "suggested_strike": 31.0,
       "levels": [
@@ -77,7 +77,7 @@
           "touch_count": 6,
           "last_touch": "2026-12-07T18:45:00+00:00",
           "in_hvn": true,
-          "score": 21.89466046336532
+          "score": 21.88127467954074
         },
         {
           "price": 31.234824944164938,
@@ -85,7 +85,7 @@
           "touch_count": 5,
           "last_touch": "2026-10-26T18:00:00+00:00",
           "in_hvn": true,
-          "score": 17.671933190638047
+          "score": 17.65854740681347
         },
         {
           "price": 30.05905032099086,
@@ -109,51 +109,43 @@
           "touch_count": 4,
           "last_touch": "2026-11-25T20:30:00+00:00",
           "in_hvn": false,
-          "score": 13.547690766395622
+          "score": 13.534304982571044
         },
         {
-          "price": 28.308234555984555,
+          "price": 28.947781586891836,
           "level_type": "support",
           "touch_count": 3,
-          "last_touch": "2026-12-15T14:30:00+00:00",
-          "in_hvn": false,
-          "score": 11.0
+          "last_touch": "2026-12-16T16:30:00+00:00",
+          "in_hvn": true,
+          "score": 13.0
         }
       ]
     },
     {
       "symbol": "QBTS",
-      "current_price": 8.755,
+      "current_price": 8.785,
       "nearest_support": 8.69,
       "nearest_resist": 11.67026985974933,
-      "pct_to_support": 0.007479861910241805,
-      "pct_to_resist": 0.24980312321689088,
-      "signal": "BUY_ZONE",
+      "pct_to_support": 0.010932105868814804,
+      "pct_to_resist": 0.24723248857343083,
+      "signal": "NEUTRAL",
       "suggested_strike": 12.0,
       "levels": [
+        {
+          "price": 8.495759366376152,
+          "level_type": "support",
+          "touch_count": 5,
+          "last_touch": "2026-12-16T16:00:00+00:00",
+          "in_hvn": false,
+          "score": 17.0
+        },
         {
           "price": 12.186185421392803,
           "level_type": "resistance",
           "touch_count": 5,
           "last_touch": "2026-10-28T13:30:00+00:00",
           "in_hvn": false,
-          "score": 15.724660461783165
-        },
-        {
-          "price": 11.67026985974933,
-          "level_type": "resistance",
-          "touch_count": 4,
-          "last_touch": "2026-10-28T17:00:00+00:00",
-          "in_hvn": true,
-          "score": 14.728902886025589
-        },
-        {
-          "price": 8.498778842938357,
-          "level_type": "support",
-          "touch_count": 4,
-          "last_touch": "2026-12-15T15:15:00+00:00",
-          "in_hvn": false,
-          "score": 14.0
+          "score": 15.711274678055556
         },
         {
           "price": 11.830979537281609,
@@ -161,7 +153,23 @@
           "touch_count": 4,
           "last_touch": "2026-11-09T20:00:00+00:00",
           "in_hvn": false,
-          "score": 13.081630158752862
+          "score": 13.068244375025252
+        },
+        {
+          "price": 11.67026985974933,
+          "level_type": "resistance",
+          "touch_count": 4,
+          "last_touch": "2026-10-28T17:00:00+00:00",
+          "in_hvn": false,
+          "score": 12.71551710229798
+        },
+        {
+          "price": 8.5889044343399,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-15T19:45:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
         },
         {
           "price": 8.69,
@@ -169,27 +177,35 @@
           "touch_count": 2,
           "last_touch": "2026-12-11T15:00:00+00:00",
           "in_hvn": false,
-          "score": 8.0
+          "score": 7.993092859873737
         }
       ]
     },
     {
       "symbol": "DRAM",
-      "current_price": 38.56,
-      "nearest_support": 38.45395056503823,
-      "nearest_resist": 39.72833739392121,
-      "pct_to_support": 0.0027578293882292073,
-      "pct_to_resist": 0.02940816229827861,
-      "signal": "BUY_ZONE",
-      "suggested_strike": 40.0,
+      "current_price": 41.495,
+      "nearest_support": 39.756345945945945,
+      "nearest_resist": 41.79413686176398,
+      "pct_to_support": 0.043732742853631074,
+      "pct_to_resist": 0.007157388194267355,
+      "signal": "CALL_ZONE",
+      "suggested_strike": 42.0,
       "levels": [
         {
-          "price": 39.72833739392121,
-          "level_type": "resistance",
-          "touch_count": 6,
-          "last_touch": "2026-12-15T18:00:00+00:00",
+          "price": 39.23581988826098,
+          "level_type": "support",
+          "touch_count": 7,
+          "last_touch": "2026-12-15T15:15:00+00:00",
           "in_hvn": true,
-          "score": 22.0
+          "score": 25.0
+        },
+        {
+          "price": 38.4426516497523,
+          "level_type": "support",
+          "touch_count": 7,
+          "last_touch": "2026-12-15T20:45:00+00:00",
+          "in_hvn": false,
+          "score": 23.0
         },
         {
           "price": 41.79413686176398,
@@ -205,35 +221,35 @@
           "touch_count": 6,
           "last_touch": "2026-12-10T14:30:00+00:00",
           "in_hvn": false,
-          "score": 19.97678167225084
+          "score": 19.963395888575086
         },
         {
-          "price": 38.45395056503823,
+          "price": 39.756345945945945,
           "level_type": "support",
-          "touch_count": 6,
-          "last_touch": "2026-11-19T17:00:00+00:00",
-          "in_hvn": false,
-          "score": 19.368902884372055
+          "touch_count": 5,
+          "last_touch": "2026-12-16T16:00:00+00:00",
+          "in_hvn": true,
+          "score": 19.0
         },
         {
-          "price": 38.01928985223772,
-          "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-11-17T20:00:00+00:00",
+          "price": 47.82265500078915,
+          "level_type": "resistance",
+          "touch_count": 5,
+          "last_touch": "2026-11-04T14:45:00+00:00",
           "in_hvn": false,
-          "score": 7.314357429826599
+          "score": 15.916426191605387
         }
       ]
     },
     {
       "symbol": "HPE",
-      "current_price": 42.64,
-      "nearest_support": 41.46381591265265,
-      "nearest_resist": 43.12996403571127,
-      "pct_to_support": 0.028366518166709303,
-      "pct_to_resist": 0.011360177237930943,
-      "signal": "NEUTRAL",
-      "suggested_strike": 44.0,
+      "current_price": 44.35,
+      "nearest_support": 44.15663060511089,
+      "nearest_resist": 47.23086252431929,
+      "pct_to_support": 0.00437917006436467,
+      "pct_to_resist": 0.06099534013032108,
+      "signal": "BUY_ZONE",
+      "suggested_strike": 48.0,
       "levels": [
         {
           "price": 48.39048265332712,
@@ -241,15 +257,15 @@
           "touch_count": 8,
           "last_touch": "2026-12-09T14:45:00+00:00",
           "in_hvn": true,
-          "score": 27.94799379176869
+          "score": 27.934608008178788
         },
         {
-          "price": 43.12996403571127,
-          "level_type": "resistance",
+          "price": 43.896638472104165,
+          "level_type": "support",
           "touch_count": 4,
-          "last_touch": "2026-12-15T19:15:00+00:00",
+          "last_touch": "2026-12-07T20:15:00+00:00",
           "in_hvn": false,
-          "score": 14.0
+          "score": 13.883092856663637
         },
         {
           "price": 47.23086252431929,
@@ -257,7 +273,23 @@
           "touch_count": 4,
           "last_touch": "2026-12-02T14:45:00+00:00",
           "in_hvn": false,
-          "score": 13.744357428132323
+          "score": 13.730971644542425
+        },
+        {
+          "price": 47.832707468654256,
+          "level_type": "resistance",
+          "touch_count": 3,
+          "last_touch": "2026-12-09T19:45:00+00:00",
+          "in_hvn": true,
+          "score": 12.940668614239394
+        },
+        {
+          "price": 44.15663060511089,
+          "level_type": "support",
+          "touch_count": 3,
+          "last_touch": "2026-12-07T17:30:00+00:00",
+          "in_hvn": false,
+          "score": 10.879759523330303
         },
         {
           "price": 41.10964259363743,
@@ -266,34 +298,18 @@
           "last_touch": "2026-12-14T17:15:00+00:00",
           "in_hvn": false,
           "score": 8.0
-        },
-        {
-          "price": 41.46381591265265,
-          "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-12-14T20:45:00+00:00",
-          "in_hvn": false,
-          "score": 8.0
-        },
-        {
-          "price": 39.712324535315986,
-          "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-11-25T20:30:00+00:00",
-          "in_hvn": false,
-          "score": 7.547690761465656
         }
       ]
     },
     {
       "symbol": "SPCX",
-      "current_price": 148.91,
+      "current_price": 148.36,
       "nearest_support": 146.16908325416034,
-      "nearest_resist": 149.88733667045057,
-      "pct_to_support": 0.018751685957239812,
-      "pct_to_resist": 0.006520475259356886,
+      "nearest_resist": 148.73696953921123,
+      "pct_to_support": 0.014988920345283162,
+      "pct_to_resist": 0.0025344710220940544,
       "signal": "CALL_ZONE",
-      "suggested_strike": 150.0,
+      "suggested_strike": 149.0,
       "levels": [
         {
           "price": 136.12382907278965,
@@ -301,7 +317,7 @@
           "touch_count": 10,
           "last_touch": "2026-12-11T14:30:00+00:00",
           "in_hvn": false,
-          "score": 32.0
+          "score": 31.992486794625925
         },
         {
           "price": 146.16908325416034,
@@ -317,43 +333,59 @@
           "touch_count": 8,
           "last_touch": "2026-12-10T18:30:00+00:00",
           "in_hvn": true,
-          "score": 27.981630153392594
+          "score": 27.968244370383502
         },
         {
-          "price": 149.88733667045057,
+          "price": 148.73696953921123,
           "level_type": "resistance",
-          "touch_count": 5,
-          "last_touch": "2026-12-15T14:45:00+00:00",
+          "touch_count": 7,
+          "last_touch": "2026-12-14T14:30:00+00:00",
           "in_hvn": false,
-          "score": 17.0
+          "score": 23.0
         },
         {
-          "price": 151.20479473536824,
+          "price": 149.8233680306741,
           "level_type": "resistance",
-          "touch_count": 2,
-          "last_touch": "2026-10-27T16:15:00+00:00",
+          "touch_count": 6,
+          "last_touch": "2026-12-16T18:45:00+00:00",
           "in_hvn": false,
-          "score": 6.69890288066532
+          "score": 20.0
+        },
+        {
+          "price": 151.05545142175453,
+          "level_type": "resistance",
+          "touch_count": 3,
+          "last_touch": "2026-12-16T14:30:00+00:00",
+          "in_hvn": false,
+          "score": 11.0
         }
       ]
     },
     {
       "symbol": "AMC",
-      "current_price": 3.865,
-      "nearest_support": 3.200012880551695,
-      "nearest_resist": 3.9044588610883397,
-      "pct_to_support": 0.20780763836602387,
-      "pct_to_resist": 0.010106102405530441,
+      "current_price": 3.495,
+      "nearest_support": 3.387753622602234,
+      "nearest_resist": 3.7663893443978695,
+      "pct_to_support": 0.03165707703247535,
+      "pct_to_resist": 0.07205557354327538,
       "signal": "NEUTRAL",
       "suggested_strike": 4.0,
       "levels": [
+        {
+          "price": 3.387753622602234,
+          "level_type": "support",
+          "touch_count": 6,
+          "last_touch": "2026-12-16T17:30:00+00:00",
+          "in_hvn": false,
+          "score": 20.0
+        },
         {
           "price": 3.1706122778831167,
           "level_type": "support",
           "touch_count": 6,
           "last_touch": "2026-12-08T18:15:00+00:00",
           "in_hvn": false,
-          "score": 19.923145303134007
+          "score": 19.909759520241415
         },
         {
           "price": 3.1286044819457017,
@@ -361,15 +393,7 @@
           "touch_count": 5,
           "last_touch": "2026-11-18T16:15:00+00:00",
           "in_hvn": false,
-          "score": 16.33890287889158
-        },
-        {
-          "price": 3.200012880551695,
-          "level_type": "support",
-          "touch_count": 4,
-          "last_touch": "2026-12-08T16:45:00+00:00",
-          "in_hvn": true,
-          "score": 15.921327121315825
+          "score": 16.32551709599899
         },
         {
           "price": 3.9044588610883397,
@@ -378,17 +402,33 @@
           "last_touch": "2026-12-15T18:00:00+00:00",
           "in_hvn": false,
           "score": 11.0
+        },
+        {
+          "price": 3.862961162577624,
+          "level_type": "resistance",
+          "touch_count": 2,
+          "last_touch": "2026-12-15T20:45:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
+        },
+        {
+          "price": 3.7663893443978695,
+          "level_type": "resistance",
+          "touch_count": 2,
+          "last_touch": "2026-12-10T17:00:00+00:00",
+          "in_hvn": false,
+          "score": 7.96642618690808
         }
       ]
     },
     {
       "symbol": "WULF",
-      "current_price": 9.18,
-      "nearest_support": 9.047295648230183,
+      "current_price": 10.035,
+      "nearest_support": 9.98677239355301,
       "nearest_resist": 11.916309584285235,
-      "pct_to_support": 0.014667847379982174,
-      "pct_to_resist": 0.22962726546596054,
-      "signal": "NEUTRAL",
+      "pct_to_support": 0.004829148452218935,
+      "pct_to_resist": 0.1578768637201431,
+      "signal": "BUY_ZONE",
       "suggested_strike": 12.0,
       "levels": [
         {
@@ -397,7 +437,7 @@
           "touch_count": 6,
           "last_touch": "2026-11-18T14:30:00+00:00",
           "in_hvn": false,
-          "score": 19.336781665149495
+          "score": 19.323395882410775
         },
         {
           "price": 12.79394718924814,
@@ -405,7 +445,7 @@
           "touch_count": 5,
           "last_touch": "2026-11-19T16:30:00+00:00",
           "in_hvn": false,
-          "score": 16.368296816664646
+          "score": 16.354911033925926
         },
         {
           "price": 11.916309584285235,
@@ -413,7 +453,7 @@
           "touch_count": 4,
           "last_touch": "2026-11-30T14:45:00+00:00",
           "in_hvn": true,
-          "score": 15.686175604543434
+          "score": 15.672789821804713
         },
         {
           "price": 9.047295648230183,
@@ -422,17 +462,33 @@
           "last_touch": "2026-12-15T17:15:00+00:00",
           "in_hvn": false,
           "score": 11.0
+        },
+        {
+          "price": 9.98677239355301,
+          "level_type": "support",
+          "touch_count": 3,
+          "last_touch": "2026-12-08T16:00:00+00:00",
+          "in_hvn": false,
+          "score": 10.907032246047137
+        },
+        {
+          "price": 9.236522567182922,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-11T15:00:00+00:00",
+          "in_hvn": false,
+          "score": 7.993092852107744
         }
       ]
     },
     {
       "symbol": "COP",
-      "current_price": 123.03,
-      "nearest_support": null,
+      "current_price": 123.695,
+      "nearest_support": 123.5262428824497,
       "nearest_resist": 136.61795048893688,
-      "pct_to_support": null,
-      "pct_to_resist": 0.09945948127832012,
-      "signal": "NEUTRAL",
+      "pct_to_support": 0.0013661640928469957,
+      "pct_to_resist": 0.09459189251988795,
+      "signal": "BUY_ZONE",
       "suggested_strike": 137.0,
       "levels": [
         {
@@ -441,7 +497,7 @@
           "touch_count": 10,
           "last_touch": "2026-12-10T17:30:00+00:00",
           "in_hvn": true,
-          "score": 33.98041802710101
+          "score": 33.96703224463199
         },
         {
           "price": 137.61329924599437,
@@ -449,7 +505,7 @@
           "touch_count": 7,
           "last_touch": "2026-12-10T14:30:00+00:00",
           "in_hvn": true,
-          "score": 24.976781663464646
+          "score": 24.963395880995623
         },
         {
           "price": 140.95479267734126,
@@ -457,17 +513,25 @@
           "touch_count": 6,
           "last_touch": "2026-12-02T20:45:00+00:00",
           "in_hvn": false,
-          "score": 19.751630148313133
+          "score": 19.738244365844107
+        },
+        {
+          "price": 123.5262428824497,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-15T18:30:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
         }
       ]
     },
     {
       "symbol": "CVX",
-      "current_price": 191.45,
+      "current_price": 192.62,
       "nearest_support": null,
       "nearest_resist": 210.82898565055422,
       "pct_to_support": null,
-      "pct_to_resist": 0.0919180329533748,
+      "pct_to_resist": 0.08636851139973382,
       "signal": "NEUTRAL",
       "suggested_strike": 215.0,
       "levels": [
@@ -477,7 +541,7 @@
           "touch_count": 9,
           "last_touch": "2026-12-09T17:15:00+00:00",
           "in_hvn": false,
-          "score": 28.951024086215824
+          "score": 28.93763830384613
         },
         {
           "price": 210.82898565055422,
@@ -485,7 +549,7 @@
           "touch_count": 8,
           "last_touch": "2026-12-10T20:30:00+00:00",
           "in_hvn": true,
-          "score": 27.98405438924613
+          "score": 27.97066860687643
         },
         {
           "price": 212.72109662315924,
@@ -493,18 +557,18 @@
           "touch_count": 8,
           "last_touch": "2026-12-10T17:30:00+00:00",
           "in_hvn": true,
-          "score": 27.980418025609765
+          "score": 27.967032243240066
         }
       ]
     },
     {
       "symbol": "VTI",
-      "current_price": 340.33,
-      "nearest_support": null,
+      "current_price": 344.51,
+      "nearest_support": 343.0529231457102,
       "nearest_resist": 364.6427282644014,
-      "pct_to_support": null,
-      "pct_to_resist": 0.06667547815946662,
-      "signal": "NEUTRAL",
+      "pct_to_support": 0.004247382126724744,
+      "pct_to_resist": 0.05521220280527087,
+      "signal": "BUY_ZONE",
       "suggested_strike": 365.0,
       "levels": [
         {
@@ -513,7 +577,7 @@
           "touch_count": 14,
           "last_touch": "2026-11-04T20:30:00+00:00",
           "in_hvn": false,
-          "score": 42.936781660478786
+          "score": 42.923395878144106
         },
         {
           "price": 375.33529419312265,
@@ -521,7 +585,7 @@
           "touch_count": 9,
           "last_touch": "2026-11-13T14:30:00+00:00",
           "in_hvn": true,
-          "score": 30.191327115024244
+          "score": 30.177941332689564
         },
         {
           "price": 364.6427282644014,
@@ -529,18 +593,34 @@
           "touch_count": 8,
           "last_touch": "2026-12-03T20:45:00+00:00",
           "in_hvn": true,
-          "score": 27.78072105441818
+          "score": 27.7673352720835
+        },
+        {
+          "price": 343.0529231457102,
+          "level_type": "support",
+          "touch_count": 3,
+          "last_touch": "2026-12-15T18:45:00+00:00",
+          "in_hvn": false,
+          "score": 11.0
+        },
+        {
+          "price": 338.45812003617203,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-16T16:00:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
         }
       ]
     },
     {
       "symbol": "SPGI",
-      "current_price": 439.34,
-      "nearest_support": null,
-      "nearest_resist": 452.1751990519368,
-      "pct_to_support": null,
-      "pct_to_resist": 0.028385455635001663,
-      "signal": "NEUTRAL",
+      "current_price": 448.355,
+      "nearest_support": 446.0201376012082,
+      "nearest_resist": 452.08593398886256,
+      "pct_to_support": 0.005234881122967234,
+      "pct_to_resist": 0.008252709735831905,
+      "signal": "BUY_ZONE",
       "suggested_strike": 455.0,
       "levels": [
         {
@@ -549,13 +629,21 @@
           "touch_count": 16,
           "last_touch": "2026-12-07T18:30:00+00:00",
           "in_hvn": false,
-          "score": 49.89435741657812
+          "score": 49.880971634334344
         },
         {
-          "price": 452.1751990519368,
+          "price": 440.29205067616704,
+          "level_type": "support",
+          "touch_count": 9,
+          "last_touch": "2026-12-15T19:00:00+00:00",
+          "in_hvn": false,
+          "score": 29.0
+        },
+        {
+          "price": 452.08593398886256,
           "level_type": "resistance",
           "touch_count": 8,
-          "last_touch": "2026-12-14T19:00:00+00:00",
+          "last_touch": "2026-12-16T19:00:00+00:00",
           "in_hvn": false,
           "score": 26.0
         },
@@ -565,19 +653,35 @@
           "touch_count": 8,
           "last_touch": "2026-12-02T20:15:00+00:00",
           "in_hvn": false,
-          "score": 25.751024083244783
+          "score": 25.73763830100101
+        },
+        {
+          "price": 446.0201376012082,
+          "level_type": "support",
+          "touch_count": 6,
+          "last_touch": "2026-11-20T17:45:00+00:00",
+          "in_hvn": false,
+          "score": 19.385517088879798
+        },
+        {
+          "price": 434.3692208155949,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-16T14:45:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
         }
       ]
     },
     {
       "symbol": "TSLA",
-      "current_price": 366.0,
+      "current_price": 365.15,
       "nearest_support": 364.7225222843637,
-      "nearest_resist": 381.50971962205784,
-      "pct_to_support": 0.003502601669990282,
-      "pct_to_resist": 0.04065353731334166,
+      "nearest_resist": 370.2172518137215,
+      "pct_to_support": 0.001172062840975215,
+      "pct_to_resist": 0.013687238476588164,
       "signal": "BUY_ZONE",
-      "suggested_strike": 385.0,
+      "suggested_strike": 375.0,
       "levels": [
         {
           "price": 392.80799023796556,
@@ -585,7 +689,7 @@
           "touch_count": 9,
           "last_touch": "2026-11-23T15:30:00+00:00",
           "in_hvn": false,
-          "score": 28.483448324136027
+          "score": 28.470062542031986
         },
         {
           "price": 389.0308784855827,
@@ -593,15 +697,15 @@
           "touch_count": 8,
           "last_touch": "2026-11-24T20:45:00+00:00",
           "in_hvn": false,
-          "score": 25.518902869590573
+          "score": 25.50551708748653
         },
         {
-          "price": 381.50971962205784,
+          "price": 370.2172518137215,
           "level_type": "resistance",
-          "touch_count": 6,
-          "last_touch": "2026-11-17T17:15:00+00:00",
+          "touch_count": 7,
+          "last_touch": "2026-12-16T18:45:00+00:00",
           "in_hvn": false,
-          "score": 19.311024081711786
+          "score": 23.0
         },
         {
           "price": 364.7225222843637,
@@ -620,10 +724,10 @@
           "score": 14.0
         },
         {
-          "price": 361.031483674582,
+          "price": 357.814366661156,
           "level_type": "support",
           "touch_count": 4,
-          "last_touch": "2026-12-14T21:00:00+00:00",
+          "last_touch": "2026-12-16T16:00:00+00:00",
           "in_hvn": false,
           "score": 14.0
         }
@@ -631,11 +735,11 @@
     },
     {
       "symbol": "NVDA",
-      "current_price": 118.86,
-      "nearest_support": null,
+      "current_price": 123.41,
+      "nearest_support": 118.27026864706605,
       "nearest_resist": 153.74734979190097,
-      "pct_to_support": null,
-      "pct_to_resist": 0.22691350347906128,
+      "pct_to_support": 0.04345750975058305,
+      "pct_to_resist": 0.19731949742849533,
       "signal": "NEUTRAL",
       "suggested_strike": 154.0,
       "levels": [
@@ -645,7 +749,7 @@
           "touch_count": 5,
           "last_touch": "2026-12-02T19:15:00+00:00",
           "in_hvn": true,
-          "score": 18.749811958779123
+          "score": 18.736426176858924
         },
         {
           "price": 218.30110825882633,
@@ -653,7 +757,7 @@
           "touch_count": 6,
           "last_touch": "2026-10-28T18:30:00+00:00",
           "in_hvn": false,
-          "score": 18.730721049688217
+          "score": 18.717335267768014
         },
         {
           "price": 209.2252754315038,
@@ -661,18 +765,26 @@
           "touch_count": 4,
           "last_touch": "2026-11-03T17:00:00+00:00",
           "in_hvn": false,
-          "score": 12.903448322415489
+          "score": 12.890062540495286
+        },
+        {
+          "price": 118.27026864706605,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-16T16:00:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
         }
       ]
     },
     {
       "symbol": "AAPL",
-      "current_price": 327.665,
-      "nearest_support": null,
+      "current_price": 325.835,
+      "nearest_support": 323.26495829879076,
       "nearest_resist": 346.32847847369817,
-      "pct_to_support": null,
-      "pct_to_resist": 0.05388952868083455,
-      "signal": "NEUTRAL",
+      "pct_to_support": 0.007950263816821602,
+      "pct_to_resist": 0.05917352960407662,
+      "signal": "BUY_ZONE",
       "suggested_strike": 350.0,
       "levels": [
         {
@@ -681,7 +793,7 @@
           "touch_count": 17,
           "last_touch": "2026-12-09T21:00:00+00:00",
           "in_hvn": true,
-          "score": 54.9555695328101
+          "score": 54.9421837508505
         },
         {
           "price": 354.555356058215,
@@ -689,7 +801,7 @@
           "touch_count": 16,
           "last_touch": "2026-12-09T14:30:00+00:00",
           "in_hvn": false,
-          "score": 49.947690744931315
+          "score": 49.934304962971716
         },
         {
           "price": 346.32847847369817,
@@ -697,18 +809,26 @@
           "touch_count": 14,
           "last_touch": "2026-12-10T19:30:00+00:00",
           "in_hvn": false,
-          "score": 43.982842260082826
+          "score": 43.969456478123234
+        },
+        {
+          "price": 323.26495829879076,
+          "level_type": "support",
+          "touch_count": 3,
+          "last_touch": "2026-12-16T16:00:00+00:00",
+          "in_hvn": false,
+          "score": 11.0
         }
       ]
     },
     {
       "symbol": "LCID",
-      "current_price": 2.71,
+      "current_price": 2.78,
       "nearest_support": 2.7028280527767365,
       "nearest_resist": 2.8017593883636995,
-      "pct_to_support": 0.0026534974046519004,
-      "pct_to_resist": 0.03275063117296787,
-      "signal": "BUY_ZONE",
+      "pct_to_support": 0.02855229623060226,
+      "pct_to_resist": 0.007766330133155287,
+      "signal": "CALL_ZONE",
       "suggested_strike": 3.0,
       "levels": [
         {
@@ -733,7 +853,15 @@
           "touch_count": 4,
           "last_touch": "2026-12-03T20:30:00+00:00",
           "in_hvn": false,
-          "score": 13.780418015984512
+          "score": 13.767032234131314
+        },
+        {
+          "price": 2.518743225992919,
+          "level_type": "support",
+          "touch_count": 3,
+          "last_touch": "2026-12-16T16:15:00+00:00",
+          "in_hvn": false,
+          "score": 11.0
         },
         {
           "price": 3.1237081989728894,
@@ -749,26 +877,18 @@
           "touch_count": 3,
           "last_touch": "2026-12-02T16:30:00+00:00",
           "in_hvn": false,
-          "score": 10.746478622045117
-        },
-        {
-          "price": 2.5175947833523376,
-          "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-11-30T14:30:00+00:00",
-          "in_hvn": false,
-          "score": 7.685872561439057
+          "score": 10.733092840191919
         }
       ]
     },
     {
       "symbol": "AMZN",
-      "current_price": 250.92,
+      "current_price": 249.92,
       "nearest_support": 246.99842982416286,
-      "nearest_resist": 254.4345967988943,
-      "pct_to_support": 0.015876903260595144,
-      "pct_to_resist": 0.013813360459278454,
-      "signal": "NEUTRAL",
+      "nearest_resist": 250.34776834036757,
+      "pct_to_support": 0.011828294527689857,
+      "pct_to_resist": 0.0017086964393706646,
+      "signal": "CALL_ZONE",
       "suggested_strike": 255.0,
       "levels": [
         {
@@ -788,20 +908,20 @@
           "score": 40.0
         },
         {
-          "price": 261.82025672120176,
+          "price": 250.34776834036757,
           "level_type": "resistance",
           "touch_count": 9,
-          "last_touch": "2026-12-09T14:30:00+00:00",
+          "last_touch": "2026-12-16T19:00:00+00:00",
           "in_hvn": false,
-          "score": 28.947690741705724
+          "score": 29.0
         },
         {
-          "price": 244.9286736905005,
+          "price": 244.99146361745963,
           "level_type": "support",
-          "touch_count": 4,
-          "last_touch": "2026-11-25T20:45:00+00:00",
+          "touch_count": 5,
+          "last_touch": "2026-12-16T15:00:00+00:00",
           "in_hvn": false,
-          "score": 13.547993772008754
+          "score": 17.0
         },
         {
           "price": 246.99842982416286,
@@ -809,7 +929,7 @@
           "touch_count": 3,
           "last_touch": "2026-10-26T19:00:00+00:00",
           "in_hvn": false,
-          "score": 9.673145287160269
+          "score": 9.659759505479798
         },
         {
           "price": 236.3992643853379,
@@ -817,20 +937,28 @@
           "touch_count": 2,
           "last_touch": "2026-11-25T15:45:00+00:00",
           "in_hvn": false,
-          "score": 7.541933165948148
+          "score": 7.528547384267677
         }
       ]
     },
     {
       "symbol": "RIVN",
-      "current_price": 11.595,
-      "nearest_support": 11.430473249553255,
-      "nearest_resist": 12.001173883505558,
-      "pct_to_support": 0.01439369541879427,
-      "pct_to_resist": 0.03384451283251581,
-      "signal": "NEUTRAL",
-      "suggested_strike": 12.5,
+      "current_price": 11.73,
+      "nearest_support": 11.625202272550393,
+      "nearest_resist": 11.827827679038494,
+      "pct_to_support": 0.009014701421329907,
+      "pct_to_resist": 0.008270976014629098,
+      "signal": "BUY_ZONE",
+      "suggested_strike": 12.0,
       "levels": [
+        {
+          "price": 11.827827679038494,
+          "level_type": "resistance",
+          "touch_count": 7,
+          "last_touch": "2026-12-16T14:30:00+00:00",
+          "in_hvn": false,
+          "score": 23.0
+        },
         {
           "price": 12.145233941115974,
           "level_type": "resistance",
@@ -845,51 +973,43 @@
           "touch_count": 7,
           "last_touch": "2026-12-09T17:15:00+00:00",
           "in_hvn": false,
-          "score": 22.951024073272727
+          "score": 22.93763829166498
         },
         {
-          "price": 12.001173883505558,
+          "price": 11.998373753553658,
           "level_type": "resistance",
-          "touch_count": 5,
-          "last_touch": "2026-12-07T20:15:00+00:00",
+          "touch_count": 6,
+          "last_touch": "2026-12-16T19:00:00+00:00",
           "in_hvn": true,
-          "score": 18.896478618727272
+          "score": 22.0
         },
         {
-          "price": 12.389243873881407,
-          "level_type": "resistance",
-          "touch_count": 5,
-          "last_touch": "2026-12-14T14:45:00+00:00",
-          "in_hvn": false,
-          "score": 17.0
-        },
-        {
-          "price": 11.294048641233278,
+          "price": 11.625202272550393,
           "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-12-09T14:45:00+00:00",
-          "in_hvn": false,
-          "score": 7.947993770242425
+          "touch_count": 6,
+          "last_touch": "2026-12-11T17:45:00+00:00",
+          "in_hvn": true,
+          "score": 21.996426170452864
         },
         {
-          "price": 11.053404078967198,
+          "price": 11.524556647800617,
           "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-11-24T16:15:00+00:00",
+          "touch_count": 4,
+          "last_touch": "2026-12-16T18:15:00+00:00",
           "in_hvn": false,
-          "score": 7.513448315696969
+          "score": 14.0
         }
       ]
     },
     {
       "symbol": "MSFT",
-      "current_price": 422.34,
+      "current_price": 423.86,
       "nearest_support": null,
-      "nearest_resist": 477.16123898184117,
+      "nearest_resist": 526.0607462281049,
       "pct_to_support": null,
-      "pct_to_resist": 0.11489038610683855,
+      "pct_to_resist": 0.1942755603053296,
       "signal": "NEUTRAL",
-      "suggested_strike": 480.0,
+      "suggested_strike": 530.0,
       "levels": [
         {
           "price": 531.4665847979102,
@@ -897,7 +1017,7 @@
           "touch_count": 10,
           "last_touch": "2026-11-12T17:45:00+00:00",
           "in_hvn": true,
-          "score": 33.16617558679731
+          "score": 33.15278980535892
         },
         {
           "price": 526.0607462281049,
@@ -905,25 +1025,25 @@
           "touch_count": 9,
           "last_touch": "2026-11-19T14:45:00+00:00",
           "in_hvn": false,
-          "score": 28.366175586797308
+          "score": 28.352789805358924
         },
         {
-          "price": 477.16123898184117,
+          "price": 534.8619536360598,
           "level_type": "resistance",
           "touch_count": 6,
-          "last_touch": "2026-12-08T20:45:00+00:00",
-          "in_hvn": false,
-          "score": 19.926175586797306
+          "last_touch": "2026-11-10T19:45:00+00:00",
+          "in_hvn": true,
+          "score": 21.097032229601346
         }
       ]
     },
     {
       "symbol": "GOOGL",
-      "current_price": 262.85,
-      "nearest_support": 262.54846769995123,
+      "current_price": 265.93,
+      "nearest_support": 264.3612163618292,
       "nearest_resist": 282.37983324832436,
-      "pct_to_support": 0.001148482421894733,
-      "pct_to_resist": 0.0691615722825002,
+      "pct_to_support": 0.005934242774944891,
+      "pct_to_resist": 0.05825427778993834,
       "signal": "BUY_ZONE",
       "suggested_strike": 285.0,
       "levels": [
@@ -933,7 +1053,7 @@
           "touch_count": 10,
           "last_touch": "2026-12-04T14:30:00+00:00",
           "in_hvn": false,
-          "score": 31.802236191054547
+          "score": 31.788850409958584
         },
         {
           "price": 282.37983324832436,
@@ -941,7 +1061,7 @@
           "touch_count": 9,
           "last_touch": "2026-12-09T20:45:00+00:00",
           "in_hvn": true,
-          "score": 30.95526649408485
+          "score": 30.94188071298889
         },
         {
           "price": 284.3266941296861,
@@ -949,26 +1069,34 @@
           "touch_count": 8,
           "last_touch": "2026-11-23T20:30:00+00:00",
           "in_hvn": true,
-          "score": 27.489508918327275
+          "score": 27.476123137231312
         },
         {
-          "price": 262.54846769995123,
+          "price": 262.4608475567731,
           "level_type": "support",
-          "touch_count": 3,
-          "last_touch": "2026-12-15T19:00:00+00:00",
+          "touch_count": 4,
+          "last_touch": "2026-12-15T20:45:00+00:00",
           "in_hvn": false,
-          "score": 11.0
+          "score": 14.0
+        },
+        {
+          "price": 264.3612163618292,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-15T15:45:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
         }
       ]
     },
     {
       "symbol": "F",
-      "current_price": 11.355,
+      "current_price": 11.475,
       "nearest_support": 11.34207704552623,
       "nearest_resist": 11.668472466050652,
-      "pct_to_support": 0.0011393816513411994,
-      "pct_to_resist": 0.026864910292473808,
-      "signal": "BUY_ZONE",
+      "pct_to_support": 0.01171945437685068,
+      "pct_to_resist": 0.016580787812077297,
+      "signal": "NEUTRAL",
       "suggested_strike": 12.0,
       "levels": [
         {
@@ -977,7 +1105,7 @@
           "touch_count": 8,
           "last_touch": "2026-12-01T18:30:00+00:00",
           "in_hvn": false,
-          "score": 25.71981194687441
+          "score": 25.70642616602323
         },
         {
           "price": 11.846305534304856,
@@ -985,7 +1113,7 @@
           "touch_count": 7,
           "last_touch": "2026-12-11T17:00:00+00:00",
           "in_hvn": false,
-          "score": 23.0
+          "score": 22.99551707511414
         },
         {
           "price": 11.668472466050652,
@@ -996,12 +1124,20 @@
           "score": 20.0
         },
         {
+          "price": 11.234677512294756,
+          "level_type": "support",
+          "touch_count": 4,
+          "last_touch": "2026-12-16T16:00:00+00:00",
+          "in_hvn": false,
+          "score": 14.0
+        },
+        {
           "price": 11.34207704552623,
           "level_type": "support",
           "touch_count": 3,
           "last_touch": "2026-12-10T18:30:00+00:00",
           "in_hvn": false,
-          "score": 10.981630128692593
+          "score": 10.968244347841415
         },
         {
           "price": 11.138408122426007,
@@ -1009,43 +1145,27 @@
           "touch_count": 3,
           "last_touch": "2026-12-03T19:30:00+00:00",
           "in_hvn": false,
-          "score": 10.77920588626835
-        },
-        {
-          "price": 11.079065353955551,
-          "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-12-03T15:45:00+00:00",
-          "in_hvn": false,
-          "score": 7.774660431722896
+          "score": 10.765820105417172
         }
       ]
     },
     {
       "symbol": "AMD",
-      "current_price": 415.785,
-      "nearest_support": 414.64395608903874,
-      "nearest_resist": 437.62187520256504,
-      "pct_to_support": 0.0027518643265024806,
-      "pct_to_resist": 0.04989895715897937,
-      "signal": "BUY_ZONE",
-      "suggested_strike": 440.0,
+      "current_price": 457.735,
+      "nearest_support": 433.2649583645711,
+      "nearest_resist": 493.21376373796676,
+      "pct_to_support": 0.05647823846127565,
+      "pct_to_resist": 0.07193384764666828,
+      "signal": "NEUTRAL",
+      "suggested_strike": 495.0,
       "levels": [
-        {
-          "price": 437.62187520256504,
-          "level_type": "resistance",
-          "touch_count": 7,
-          "last_touch": "2026-12-14T15:30:00+00:00",
-          "in_hvn": false,
-          "score": 23.0
-        },
         {
           "price": 514.8498798777532,
           "level_type": "resistance",
           "touch_count": 6,
           "last_touch": "2026-11-17T13:00:00+00:00",
           "in_hvn": true,
-          "score": 21.30587255096734
+          "score": 21.292486770581817
         },
         {
           "price": 555.0569087080399,
@@ -1053,7 +1173,23 @@
           "touch_count": 6,
           "last_touch": "2026-11-19T14:45:00+00:00",
           "in_hvn": false,
-          "score": 19.36617558127037
+          "score": 19.35278980088485
+        },
+        {
+          "price": 493.21376373796676,
+          "level_type": "resistance",
+          "touch_count": 5,
+          "last_touch": "2026-12-03T21:15:00+00:00",
+          "in_hvn": true,
+          "score": 18.767941316036364
+        },
+        {
+          "price": 414.9028399545325,
+          "level_type": "support",
+          "touch_count": 5,
+          "last_touch": "2026-12-15T20:45:00+00:00",
+          "in_hvn": false,
+          "score": 17.0
         },
         {
           "price": 402.73896548397875,
@@ -1064,32 +1200,24 @@
           "score": 14.0
         },
         {
-          "price": 414.64395608903874,
+          "price": 433.2649583645711,
           "level_type": "support",
           "touch_count": 4,
-          "last_touch": "2026-12-11T20:30:00+00:00",
+          "last_touch": "2026-12-09T17:00:00+00:00",
           "in_hvn": false,
-          "score": 14.0
-        },
-        {
-          "price": 409.93788432434405,
-          "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-12-10T19:00:00+00:00",
-          "in_hvn": false,
-          "score": 7.982236187330976
+          "score": 13.937335255430304
         }
       ]
     },
     {
       "symbol": "META",
-      "current_price": 657.98,
+      "current_price": 679.37,
       "nearest_support": 638.2496282766114,
-      "nearest_resist": 663.9578925776319,
-      "pct_to_support": 0.030913252196737198,
-      "pct_to_resist": 0.009003421217608243,
-      "signal": "CALL_ZONE",
-      "suggested_strike": 665.0,
+      "nearest_resist": 686.7997748881432,
+      "pct_to_support": 0.06442678522887829,
+      "pct_to_resist": 0.010817963487762216,
+      "signal": "NEUTRAL",
+      "suggested_strike": 690.0,
       "levels": [
         {
           "price": 620.9556215005877,
@@ -1097,7 +1225,7 @@
           "touch_count": 8,
           "last_touch": "2026-12-04T20:15:00+00:00",
           "in_hvn": true,
-          "score": 27.809205882486197
+          "score": 27.795820102166665
         },
         {
           "price": 609.159705812822,
@@ -1105,7 +1233,7 @@
           "touch_count": 8,
           "last_touch": "2026-11-18T16:15:00+00:00",
           "in_hvn": false,
-          "score": 25.338902852183164
+          "score": 25.325517071863636
         },
         {
           "price": 638.2496282766114,
@@ -1113,43 +1241,27 @@
           "touch_count": 6,
           "last_touch": "2026-12-09T19:15:00+00:00",
           "in_hvn": false,
-          "score": 19.95344830672862
+          "score": 19.94006252640909
         },
         {
-          "price": 663.9578925776319,
-          "level_type": "resistance",
-          "touch_count": 3,
-          "last_touch": "2026-12-14T18:45:00+00:00",
-          "in_hvn": false,
-          "score": 11.0
-        },
-        {
-          "price": 669.0116137793972,
+          "price": 686.7997748881432,
           "level_type": "resistance",
           "touch_count": 2,
-          "last_touch": "2026-12-15T19:30:00+00:00",
+          "last_touch": "2026-12-11T18:30:00+00:00",
           "in_hvn": false,
-          "score": 8.0
-        },
-        {
-          "price": 673.6033743915764,
-          "level_type": "resistance",
-          "touch_count": 2,
-          "last_touch": "2026-12-15T16:15:00+00:00",
-          "in_hvn": false,
-          "score": 8.0
+          "score": 7.997335253681818
         }
       ]
     },
     {
       "symbol": "DIS",
-      "current_price": 129.72,
-      "nearest_support": 129.6080657833388,
-      "nearest_resist": 131.36722950672333,
-      "pct_to_support": 0.0008636361941264355,
-      "pct_to_resist": 0.012539120394854867,
-      "signal": "BUY_ZONE",
-      "suggested_strike": 132.0,
+      "current_price": 126.32,
+      "nearest_support": 118.73451147835995,
+      "nearest_resist": 126.79113774395202,
+      "pct_to_support": 0.06388613072301683,
+      "pct_to_resist": 0.003715857057008711,
+      "signal": "CALL_ZONE",
+      "suggested_strike": 127.0,
       "levels": [
         {
           "price": 133.34223119486325,
@@ -1165,7 +1277,15 @@
           "touch_count": 8,
           "last_touch": "2026-10-30T18:30:00+00:00",
           "in_hvn": false,
-          "score": 24.78890285040606
+          "score": 24.775517070338047
+        },
+        {
+          "price": 131.35842345431058,
+          "level_type": "resistance",
+          "touch_count": 7,
+          "last_touch": "2026-12-15T20:00:00+00:00",
+          "in_hvn": false,
+          "score": 23.0
         },
         {
           "price": 118.73451147835995,
@@ -1173,33 +1293,33 @@
           "touch_count": 7,
           "last_touch": "2026-11-23T17:45:00+00:00",
           "in_hvn": false,
-          "score": 22.486175577678786
+          "score": 22.472789797610773
         },
         {
-          "price": 131.36722950672333,
-          "level_type": "resistance",
-          "touch_count": 6,
-          "last_touch": "2026-12-15T18:15:00+00:00",
-          "in_hvn": false,
-          "score": 20.0
-        },
-        {
-          "price": 129.6080657833388,
+          "price": 117.69923211699295,
           "level_type": "support",
-          "touch_count": 5,
-          "last_touch": "2026-12-04T19:30:00+00:00",
+          "touch_count": 4,
+          "last_touch": "2026-11-20T20:45:00+00:00",
           "in_hvn": false,
-          "score": 16.8082967898
+          "score": 13.38915343397441
+        },
+        {
+          "price": 126.79113774395202,
+          "level_type": "resistance",
+          "touch_count": 3,
+          "last_touch": "2026-12-16T19:00:00+00:00",
+          "in_hvn": false,
+          "score": 11.0
         }
       ]
     },
     {
       "symbol": "WMT",
-      "current_price": 120.36,
-      "nearest_support": 120.14611057755272,
-      "nearest_resist": 120.73541937824187,
-      "pct_to_support": 0.001780244249431761,
-      "pct_to_resist": 0.003109438640087484,
+      "current_price": 119.785,
+      "nearest_support": 119.31212963935666,
+      "nearest_resist": 120.59647614450765,
+      "pct_to_support": 0.0039633050057247396,
+      "pct_to_resist": 0.006728854527517703,
       "signal": "BUY_ZONE",
       "suggested_strike": 121.0,
       "levels": [
@@ -1209,7 +1329,7 @@
           "touch_count": 15,
           "last_touch": "2026-12-11T15:00:00+00:00",
           "in_hvn": true,
-          "score": 49.0
+          "score": 48.99309282640674
         },
         {
           "price": 127.96834918112462,
@@ -1217,15 +1337,15 @@
           "touch_count": 10,
           "last_touch": "2026-12-07T14:30:00+00:00",
           "in_hvn": false,
-          "score": 31.889508909250168
+          "score": 31.876123129437037
         },
         {
-          "price": 120.73541937824187,
+          "price": 120.59647614450765,
           "level_type": "resistance",
-          "touch_count": 6,
-          "last_touch": "2026-12-15T19:30:00+00:00",
+          "touch_count": 7,
+          "last_touch": "2026-12-16T19:15:00+00:00",
           "in_hvn": false,
-          "score": 20.0
+          "score": 23.0
         },
         {
           "price": 118.36833727484284,
@@ -1233,43 +1353,51 @@
           "touch_count": 6,
           "last_touch": "2026-10-28T19:00:00+00:00",
           "in_hvn": false,
-          "score": 18.73132709106835
+          "score": 18.717941311255217
         },
         {
-          "price": 119.32382233927929,
+          "price": 119.31212963935666,
           "level_type": "support",
-          "touch_count": 3,
-          "last_touch": "2026-10-27T14:15:00+00:00",
+          "touch_count": 5,
+          "last_touch": "2026-12-16T18:30:00+00:00",
           "in_hvn": false,
-          "score": 9.696478606219866
-        },
-        {
-          "price": 120.14611057755272,
-          "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-12-15T18:30:00+00:00",
-          "in_hvn": false,
-          "score": 8.0
+          "score": 17.0
         }
       ]
     },
     {
       "symbol": "NFLX",
-      "current_price": 58.55,
-      "nearest_support": 58.02771252719123,
+      "current_price": 59.615,
+      "nearest_support": 59.31848609051846,
       "nearest_resist": 60.400779194883604,
-      "pct_to_support": 0.009000655894612965,
-      "pct_to_resist": 0.030641644355481792,
+      "pct_to_support": 0.004998676281607514,
+      "pct_to_resist": 0.013009421490214215,
       "signal": "BUY_ZONE",
       "suggested_strike": 61.0,
       "levels": [
+        {
+          "price": 58.75230528668077,
+          "level_type": "support",
+          "touch_count": 11,
+          "last_touch": "2026-12-16T14:30:00+00:00",
+          "in_hvn": true,
+          "score": 37.0
+        },
         {
           "price": 60.400779194883604,
           "level_type": "resistance",
           "touch_count": 11,
           "last_touch": "2026-12-10T19:30:00+00:00",
           "in_hvn": false,
-          "score": 34.98284224102559
+          "score": 34.96945646125993
+        },
+        {
+          "price": 59.31848609051846,
+          "level_type": "support",
+          "touch_count": 8,
+          "last_touch": "2026-12-14T15:45:00+00:00",
+          "in_hvn": true,
+          "score": 28.0
         },
         {
           "price": 62.89436234359625,
@@ -1277,7 +1405,7 @@
           "touch_count": 8,
           "last_touch": "2026-11-16T14:30:00+00:00",
           "in_hvn": false,
-          "score": 25.278599816783164
+          "score": 25.265214037017508
         },
         {
           "price": 63.988775718228815,
@@ -1285,7 +1413,7 @@
           "touch_count": 8,
           "last_touch": "2026-11-13T15:00:00+00:00",
           "in_hvn": false,
-          "score": 25.191933150116498
+          "score": 25.17854737035084
         },
         {
           "price": 58.02771252719123,
@@ -1294,34 +1422,18 @@
           "last_touch": "2026-12-15T17:30:00+00:00",
           "in_hvn": false,
           "score": 14.0
-        },
-        {
-          "price": 57.0648186331528,
-          "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-11-25T16:15:00+00:00",
-          "in_hvn": false,
-          "score": 7.542539210722559
-        },
-        {
-          "price": 57.505544745011946,
-          "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-11-24T14:30:00+00:00",
-          "in_hvn": false,
-          "score": 7.511327089510438
         }
       ]
     },
     {
       "symbol": "KO",
-      "current_price": 93.36,
+      "current_price": 93.11,
       "nearest_support": 92.92162765557335,
-      "nearest_resist": 94.97058650955381,
-      "pct_to_support": 0.004717656755341613,
-      "pct_to_resist": 0.01695879291418076,
+      "nearest_resist": 93.73197857312093,
+      "pct_to_support": 0.0020272174431218678,
+      "pct_to_resist": 0.0066357136869325505,
       "signal": "BUY_ZONE",
-      "suggested_strike": 95.0,
+      "suggested_strike": 94.0,
       "levels": [
         {
           "price": 96.59173214176465,
@@ -1329,7 +1441,7 @@
           "touch_count": 14,
           "last_touch": "2026-12-09T20:45:00+00:00",
           "in_hvn": false,
-          "score": 43.95526648179495
+          "score": 43.941880702254544
         },
         {
           "price": 92.92162765557335,
@@ -1345,23 +1457,23 @@
           "touch_count": 9,
           "last_touch": "2026-12-11T14:30:00+00:00",
           "in_hvn": true,
-          "score": 31.0
+          "score": 30.992486762860604
         },
         {
-          "price": 94.97058650955381,
+          "price": 93.73197857312093,
           "level_type": "resistance",
-          "touch_count": 7,
-          "last_touch": "2026-12-11T19:45:00+00:00",
-          "in_hvn": true,
-          "score": 25.0
+          "touch_count": 8,
+          "last_touch": "2026-12-16T17:00:00+00:00",
+          "in_hvn": false,
+          "score": 26.0
         },
         {
-          "price": 91.9276757328735,
+          "price": 91.89801483370563,
           "level_type": "support",
-          "touch_count": 4,
-          "last_touch": "2026-10-29T15:30:00+00:00",
+          "touch_count": 5,
+          "last_touch": "2026-12-16T15:00:00+00:00",
           "in_hvn": false,
-          "score": 12.75617557270404
+          "score": 17.0
         },
         {
           "price": 90.5943228361892,
@@ -1369,17 +1481,17 @@
           "touch_count": 2,
           "last_touch": "2026-10-28T13:30:00+00:00",
           "in_hvn": false,
-          "score": 6.724660421188888
+          "score": 6.711274641648485
         }
       ]
     },
     {
       "symbol": "SNOW",
-      "current_price": 281.83,
+      "current_price": 281.4,
       "nearest_support": 281.00090861851385,
       "nearest_resist": 294.36648210106614,
-      "pct_to_support": 0.002950493596487652,
-      "pct_to_resist": 0.042588008021789484,
+      "pct_to_support": 0.0014202494342391455,
+      "pct_to_resist": 0.04404877215815054,
       "signal": "BUY_ZONE",
       "suggested_strike": 295.0,
       "levels": [
@@ -1389,7 +1501,7 @@
           "touch_count": 9,
           "last_touch": "2026-12-09T15:00:00+00:00",
           "in_hvn": false,
-          "score": 28.948296782870035
+          "score": 28.934911003880135
         },
         {
           "price": 296.75441217499394,
@@ -1397,7 +1509,7 @@
           "touch_count": 5,
           "last_touch": "2026-12-04T14:30:00+00:00",
           "in_hvn": false,
-          "score": 16.802236176809426
+          "score": 16.78885039781953
         },
         {
           "price": 294.36648210106614,
@@ -1405,7 +1517,7 @@
           "touch_count": 4,
           "last_touch": "2026-12-03T19:00:00+00:00",
           "in_hvn": true,
-          "score": 15.778599813173065
+          "score": 15.765214034183165
         },
         {
           "price": 281.00090861851385,
@@ -1413,13 +1525,13 @@
           "touch_count": 4,
           "last_touch": "2026-12-10T18:45:00+00:00",
           "in_hvn": false,
-          "score": 13.981933146506398
+          "score": 13.968547367516498
         },
         {
-          "price": 264.40928256205945,
+          "price": 272.859540501754,
           "level_type": "support",
           "touch_count": 3,
-          "last_touch": "2026-12-11T20:00:00+00:00",
+          "last_touch": "2026-12-16T16:00:00+00:00",
           "in_hvn": false,
           "score": 11.0
         },
@@ -1435,11 +1547,11 @@
     },
     {
       "symbol": "DELL",
-      "current_price": 298.11,
-      "nearest_support": null,
+      "current_price": 322.61,
+      "nearest_support": 318.5653143595801,
       "nearest_resist": 336.3967220428123,
-      "pct_to_support": null,
-      "pct_to_resist": 0.1138141947707197,
+      "pct_to_support": 0.012696566318122384,
+      "pct_to_resist": 0.0409835207640867,
       "signal": "NEUTRAL",
       "suggested_strike": 340.0,
       "levels": [
@@ -1449,7 +1561,15 @@
           "touch_count": 6,
           "last_touch": "2026-12-07T17:15:00+00:00",
           "in_hvn": true,
-          "score": 21.8928422358165
+          "score": 21.879456456895625
+        },
+        {
+          "price": 298.12821672725926,
+          "level_type": "support",
+          "touch_count": 4,
+          "last_touch": "2026-12-15T20:45:00+00:00",
+          "in_hvn": false,
+          "score": 14.0
         },
         {
           "price": 350.84545540438404,
@@ -1457,7 +1577,15 @@
           "touch_count": 4,
           "last_touch": "2026-12-01T17:45:00+00:00",
           "in_hvn": false,
-          "score": 13.718902841877105
+          "score": 13.705517062956229
+        },
+        {
+          "price": 312.3449416197196,
+          "level_type": "support",
+          "touch_count": 4,
+          "last_touch": "2026-11-27T17:30:00+00:00",
+          "in_hvn": false,
+          "score": 13.588850396289562
         },
         {
           "price": 467.4226157822191,
@@ -1465,27 +1593,43 @@
           "touch_count": 4,
           "last_touch": "2026-10-26T13:30:00+00:00",
           "in_hvn": false,
-          "score": 12.666478599452862
+          "score": 12.653092820531986
+        },
+        {
+          "price": 318.5653143595801,
+          "level_type": "support",
+          "touch_count": 3,
+          "last_touch": "2026-12-07T14:30:00+00:00",
+          "in_hvn": false,
+          "score": 10.876123123562289
         }
       ]
     },
     {
       "symbol": "SNDK",
-      "current_price": 81.4,
-      "nearest_support": null,
-      "nearest_resist": 91.48836377907465,
-      "pct_to_support": null,
-      "pct_to_resist": 0.11026936500291927,
+      "current_price": 92.15,
+      "nearest_support": 88.42463037102338,
+      "nearest_resist": 102.85482764355689,
+      "pct_to_support": 0.04213045181354154,
+      "pct_to_resist": 0.10407705587388112,
       "signal": "NEUTRAL",
-      "suggested_strike": 92.0,
+      "suggested_strike": 103.0,
       "levels": [
+        {
+          "price": 88.42463037102338,
+          "level_type": "support",
+          "touch_count": 6,
+          "last_touch": "2026-12-09T20:15:00+00:00",
+          "in_hvn": true,
+          "score": 21.941274636981817
+        },
         {
           "price": 173.6693416536168,
           "level_type": "resistance",
           "touch_count": 7,
           "last_touch": "2026-10-28T17:00:00+00:00",
           "in_hvn": false,
-          "score": 21.72890284015825
+          "score": 21.715517061224244
         },
         {
           "price": 104.61805119476193,
@@ -1493,27 +1637,43 @@
           "touch_count": 5,
           "last_touch": "2026-12-04T17:15:00+00:00",
           "in_hvn": true,
-          "score": 18.805569506824916
+          "score": 18.792183727890908
         },
         {
-          "price": 91.48836377907465,
+          "price": 87.16541246451122,
+          "level_type": "support",
+          "touch_count": 4,
+          "last_touch": "2026-12-16T16:00:00+00:00",
+          "in_hvn": true,
+          "score": 16.0
+        },
+        {
+          "price": 102.85482764355689,
           "level_type": "resistance",
-          "touch_count": 5,
-          "last_touch": "2026-12-07T20:45:00+00:00",
+          "touch_count": 4,
+          "last_touch": "2026-12-04T14:45:00+00:00",
+          "in_hvn": true,
+          "score": 15.789153424860606
+        },
+        {
+          "price": 85.93909306609852,
+          "level_type": "support",
+          "touch_count": 4,
+          "last_touch": "2026-12-14T20:45:00+00:00",
           "in_hvn": false,
-          "score": 16.897084658340066
+          "score": 14.0
         }
       ]
     },
     {
       "symbol": "MU",
-      "current_price": 747.02,
+      "current_price": 805.9,
       "nearest_support": 717.4951773400073,
-      "nearest_resist": 775.9391891317921,
-      "pct_to_support": 0.04114985520801821,
-      "pct_to_resist": 0.03726991694304053,
-      "signal": "NEUTRAL",
-      "suggested_strike": 780.0,
+      "nearest_resist": 805.9888907125475,
+      "pct_to_support": 0.12321312456445861,
+      "pct_to_resist": 0.00011028776397761058,
+      "signal": "CALL_ZONE",
+      "suggested_strike": 810.0,
       "levels": [
         {
           "price": 717.4951773400073,
@@ -1521,15 +1681,7 @@
           "touch_count": 7,
           "last_touch": "2026-12-11T14:45:00+00:00",
           "in_hvn": false,
-          "score": 23.0
-        },
-        {
-          "price": 775.9391891317921,
-          "level_type": "resistance",
-          "touch_count": 7,
-          "last_touch": "2026-12-15T18:00:00+00:00",
-          "in_hvn": false,
-          "score": 23.0
+          "score": 22.99278978684209
         },
         {
           "price": 692.8919380093398,
@@ -1537,7 +1689,7 @@
           "touch_count": 6,
           "last_touch": "2026-11-23T16:45:00+00:00",
           "in_hvn": true,
-          "score": 21.484963444317508
+          "score": 21.471577665629965
         },
         {
           "price": 687.7211779890422,
@@ -1545,15 +1697,7 @@
           "touch_count": 5,
           "last_touch": "2026-12-01T15:15:00+00:00",
           "in_hvn": true,
-          "score": 18.715872535226598
-        },
-        {
-          "price": 797.7938098508552,
-          "level_type": "resistance",
-          "touch_count": 4,
-          "last_touch": "2026-11-12T18:30:00+00:00",
-          "in_hvn": false,
-          "score": 13.167084656438721
+          "score": 18.702486756539056
         },
         {
           "price": 907.6896888992967,
@@ -1561,17 +1705,33 @@
           "touch_count": 4,
           "last_touch": "2026-11-02T13:30:00+00:00",
           "in_hvn": false,
-          "score": 12.870114959469024
+          "score": 12.856729180781482
+        },
+        {
+          "price": 915.1243554644138,
+          "level_type": "resistance",
+          "touch_count": 4,
+          "last_touch": "2026-10-26T17:45:00+00:00",
+          "in_hvn": false,
+          "score": 12.658244332296633
+        },
+        {
+          "price": 805.9888907125475,
+          "level_type": "resistance",
+          "touch_count": 2,
+          "last_touch": "2026-12-14T15:00:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
         }
       ]
     },
     {
       "symbol": "TSM",
-      "current_price": 318.13,
-      "nearest_support": null,
+      "current_price": 335.07,
+      "nearest_support": 323.8717789369055,
       "nearest_resist": 341.27035294629644,
-      "pct_to_support": null,
-      "pct_to_resist": 0.06780651394566904,
+      "pct_to_support": 0.03457609397105278,
+      "pct_to_resist": 0.018168448834675534,
       "signal": "NEUTRAL",
       "suggested_strike": 345.0,
       "levels": [
@@ -1581,7 +1741,7 @@
           "touch_count": 5,
           "last_touch": "2026-12-10T14:45:00+00:00",
           "in_hvn": false,
-          "score": 16.97708465452424
+          "score": 16.963698876055556
         },
         {
           "price": 362.51947007668247,
@@ -1589,7 +1749,7 @@
           "touch_count": 5,
           "last_touch": "2026-12-04T18:30:00+00:00",
           "in_hvn": false,
-          "score": 16.807084654524242
+          "score": 16.793698876055554
         },
         {
           "price": 407.7284892346779,
@@ -1597,18 +1757,42 @@
           "touch_count": 5,
           "last_touch": "2026-11-13T14:30:00+00:00",
           "in_hvn": false,
-          "score": 16.191327078766665
+          "score": 16.17794130029798
+        },
+        {
+          "price": 317.79044070900244,
+          "level_type": "support",
+          "touch_count": 4,
+          "last_touch": "2026-12-15T20:45:00+00:00",
+          "in_hvn": false,
+          "score": 14.0
+        },
+        {
+          "price": 323.8717789369055,
+          "level_type": "support",
+          "touch_count": 3,
+          "last_touch": "2026-12-14T17:30:00+00:00",
+          "in_hvn": false,
+          "score": 11.0
+        },
+        {
+          "price": 320.7781413693452,
+          "level_type": "support",
+          "touch_count": 3,
+          "last_touch": "2026-12-11T15:00:00+00:00",
+          "in_hvn": false,
+          "score": 10.993092815449495
         }
       ]
     },
     {
       "symbol": "VOO",
-      "current_price": 632.88,
-      "nearest_support": null,
+      "current_price": 640.89,
+      "nearest_support": 638.6638778207912,
       "nearest_resist": 680.6001649454962,
-      "pct_to_support": null,
-      "pct_to_resist": 0.07011483012102669,
-      "signal": "NEUTRAL",
+      "pct_to_support": 0.0034855927452866683,
+      "pct_to_resist": 0.05834580564445835,
+      "signal": "BUY_ZONE",
       "suggested_strike": 685.0,
       "levels": [
         {
@@ -1617,15 +1801,15 @@
           "touch_count": 14,
           "last_touch": "2026-11-04T20:30:00+00:00",
           "in_hvn": false,
-          "score": 42.936781622327274
+          "score": 42.92339584427811
         },
         {
           "price": 680.6001649454962,
           "level_type": "resistance",
           "touch_count": 9,
           "last_touch": "2026-12-03T20:45:00+00:00",
-          "in_hvn": true,
-          "score": 30.780721016266668
+          "in_hvn": false,
+          "score": 28.76733523821751
         },
         {
           "price": 701.3383435958497,
@@ -1633,18 +1817,34 @@
           "touch_count": 9,
           "last_touch": "2026-11-13T14:30:00+00:00",
           "in_hvn": false,
-          "score": 28.191327076872728
+          "score": 28.17794129882357
+        },
+        {
+          "price": 638.6638778207912,
+          "level_type": "support",
+          "touch_count": 3,
+          "last_touch": "2026-12-15T18:45:00+00:00",
+          "in_hvn": false,
+          "score": 11.0
+        },
+        {
+          "price": 631.3087484269615,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-16T16:00:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
         }
       ]
     },
     {
       "symbol": "ARM",
-      "current_price": 156.355,
+      "current_price": 172.345,
       "nearest_support": 155.10561082755646,
       "nearest_resist": 177.74649214812507,
-      "pct_to_support": 0.008055086890651405,
-      "pct_to_resist": 0.12034832243158125,
-      "signal": "BUY_ZONE",
+      "pct_to_support": 0.11114613507831106,
+      "pct_to_resist": 0.03038874119453079,
+      "signal": "NEUTRAL",
       "suggested_strike": 178.0,
       "levels": [
         {
@@ -1653,7 +1853,7 @@
           "touch_count": 4,
           "last_touch": "2026-12-03T20:45:00+00:00",
           "in_hvn": true,
-          "score": 15.780721014755892
+          "score": 15.767335236832997
         },
         {
           "price": 177.74649214812507,
@@ -1661,7 +1861,7 @@
           "touch_count": 4,
           "last_touch": "2026-12-02T17:45:00+00:00",
           "in_hvn": true,
-          "score": 15.74799374202862
+          "score": 15.734607964105724
         },
         {
           "price": 227.7641395297668,
@@ -1669,7 +1869,7 @@
           "touch_count": 5,
           "last_touch": "2026-10-27T16:15:00+00:00",
           "in_hvn": false,
-          "score": 15.69890283293771
+          "score": 15.685517055014815
         },
         {
           "price": 152.99364630681816,
@@ -1693,17 +1893,17 @@
           "touch_count": 3,
           "last_touch": "2026-12-11T20:15:00+00:00",
           "in_hvn": false,
-          "score": 11.0
+          "score": 10.99945644895421
         }
       ]
     },
     {
       "symbol": "MRNA",
-      "current_price": 218.63,
-      "nearest_support": 216.88597738959464,
+      "current_price": 219.97,
+      "nearest_support": 219.21941298917568,
       "nearest_resist": 228.036036427717,
-      "pct_to_support": 0.008041195799729116,
-      "pct_to_resist": 0.04124802629911755,
+      "pct_to_support": 0.003423907584595987,
+      "pct_to_resist": 0.03537176208670761,
       "signal": "BUY_ZONE",
       "suggested_strike": 230.0,
       "levels": [
@@ -1713,7 +1913,7 @@
           "touch_count": 7,
           "last_touch": "2026-11-27T14:30:00+00:00",
           "in_hvn": false,
-          "score": 22.598599800977105
+          "score": 22.585214022938384
         },
         {
           "price": 260.02949020391844,
@@ -1721,15 +1921,15 @@
           "touch_count": 6,
           "last_touch": "2026-12-08T14:30:00+00:00",
           "in_hvn": false,
-          "score": 19.918599800977105
+          "score": 19.905214022938384
         },
         {
-          "price": 216.88597738959464,
+          "price": 216.48985309892188,
           "level_type": "support",
-          "touch_count": 6,
-          "last_touch": "2026-11-27T15:00:00+00:00",
+          "touch_count": 5,
+          "last_touch": "2026-12-16T18:30:00+00:00",
           "in_hvn": false,
-          "score": 19.599205861583165
+          "score": 17.0
         },
         {
           "price": 244.95964255901697,
@@ -1737,34 +1937,34 @@
           "touch_count": 5,
           "last_touch": "2026-12-11T18:00:00+00:00",
           "in_hvn": false,
-          "score": 17.0
+          "score": 16.996729174453534
         },
         {
-          "price": 212.70677636594664,
+          "price": 208.68908828070602,
           "level_type": "support",
           "touch_count": 3,
-          "last_touch": "2026-11-25T16:00:00+00:00",
+          "last_touch": "2026-12-16T14:45:00+00:00",
           "in_hvn": false,
-          "score": 10.542236164613469
+          "score": 11.0
         },
         {
-          "price": 208.41240567446488,
+          "price": 219.21941298917568,
           "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-11-23T19:45:00+00:00",
+          "touch_count": 3,
+          "last_touch": "2026-12-15T17:00:00+00:00",
           "in_hvn": false,
-          "score": 7.488599800977104
+          "score": 11.0
         }
       ]
     },
     {
       "symbol": "DNLI",
-      "current_price": 23.93,
+      "current_price": 23.67,
       "nearest_support": 21.432785621551442,
-      "nearest_resist": 24.057127962085307,
-      "pct_to_support": 0.11651375712625604,
-      "pct_to_resist": 0.005284419748095631,
-      "signal": "CALL_ZONE",
+      "nearest_resist": 24.066675260621007,
+      "pct_to_support": 0.10438280949345938,
+      "pct_to_resist": 0.016482345663676443,
+      "signal": "NEUTRAL",
       "suggested_strike": 24.5,
       "levels": [
         {
@@ -1773,7 +1973,7 @@
           "touch_count": 6,
           "last_touch": "2026-11-13T19:00:00+00:00",
           "in_hvn": false,
-          "score": 19.196781617667003
+          "score": 19.1833958396899
         },
         {
           "price": 21.432785621551442,
@@ -1781,7 +1981,7 @@
           "touch_count": 5,
           "last_touch": "2026-12-03T14:30:00+00:00",
           "in_hvn": false,
-          "score": 16.773145254030638
+          "score": 16.759759476053535
         },
         {
           "price": 18.645600528401584,
@@ -1789,26 +1989,26 @@
           "touch_count": 4,
           "last_touch": "2026-11-16T14:45:00+00:00",
           "in_hvn": true,
-          "score": 15.278902829788215
+          "score": 15.265517051811111
         },
         {
-          "price": 24.057127962085307,
+          "price": 24.066675260621007,
           "level_type": "resistance",
-          "touch_count": 2,
-          "last_touch": "2026-12-15T18:00:00+00:00",
+          "touch_count": 3,
+          "last_touch": "2026-12-15T19:45:00+00:00",
           "in_hvn": false,
-          "score": 8.0
+          "score": 11.0
         }
       ]
     },
     {
       "symbol": "UNH",
-      "current_price": 337.85,
+      "current_price": 339.38,
       "nearest_support": 335.3798737812713,
       "nearest_resist": 347.18584353899433,
-      "pct_to_support": 0.007365159366538861,
-      "pct_to_resist": 0.026890046678835138,
-      "signal": "BUY_ZONE",
+      "pct_to_support": 0.011927150468598286,
+      "pct_to_resist": 0.022483184969255873,
+      "signal": "NEUTRAL",
       "suggested_strike": 350.0,
       "levels": [
         {
@@ -1817,7 +2017,7 @@
           "touch_count": 6,
           "last_touch": "2026-11-16T14:30:00+00:00",
           "in_hvn": false,
-          "score": 19.27859979775623
+          "score": 19.26521402005387
         },
         {
           "price": 353.1340197761302,
@@ -1825,7 +2025,7 @@
           "touch_count": 5,
           "last_touch": "2026-12-10T17:00:00+00:00",
           "in_hvn": false,
-          "score": 16.979811918968352
+          "score": 16.966426141265995
         },
         {
           "price": 347.18584353899433,
@@ -1833,7 +2033,15 @@
           "touch_count": 5,
           "last_touch": "2026-11-25T19:00:00+00:00",
           "in_hvn": false,
-          "score": 16.545872525028955
+          "score": 16.5324867473266
+        },
+        {
+          "price": 325.0706910389942,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-16T14:30:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
         },
         {
           "price": 335.3798737812713,
@@ -1849,17 +2057,17 @@
           "touch_count": 2,
           "last_touch": "2026-11-24T14:30:00+00:00",
           "in_hvn": false,
-          "score": 7.511327070483501
+          "score": 7.497941292781144
         }
       ]
     },
     {
       "symbol": "ELV",
-      "current_price": 355.435,
+      "current_price": 356.34,
       "nearest_support": null,
       "nearest_resist": 392.53896606127313,
       "pct_to_support": null,
-      "pct_to_resist": 0.09452301368593662,
+      "pct_to_resist": 0.09221751008439427,
       "signal": "NEUTRAL",
       "suggested_strike": 395.0,
       "levels": [
@@ -1869,7 +2077,7 @@
           "touch_count": 6,
           "last_touch": "2026-12-08T14:30:00+00:00",
           "in_hvn": false,
-          "score": 19.918599796148147
+          "score": 19.90521401867542
         },
         {
           "price": 422.28403061660816,
@@ -1877,7 +2085,7 @@
           "touch_count": 6,
           "last_touch": "2026-11-10T14:45:00+00:00",
           "in_hvn": false,
-          "score": 19.104357371905724
+          "score": 19.090971594432997
         },
         {
           "price": 395.3330086909775,
@@ -1885,18 +2093,18 @@
           "touch_count": 5,
           "last_touch": "2026-12-07T14:30:00+00:00",
           "in_hvn": false,
-          "score": 16.88950888705724
+          "score": 16.876123109584512
         }
       ]
     },
     {
       "symbol": "USO",
-      "current_price": 127.39,
-      "nearest_support": 126.87681038961038,
+      "current_price": 132.395,
+      "nearest_support": 127.03517404528557,
       "nearest_resist": 139.48974951765223,
-      "pct_to_support": 0.004044786504434702,
-      "pct_to_resist": 0.0867429295664555,
-      "signal": "BUY_ZONE",
+      "pct_to_support": 0.04219166852799182,
+      "pct_to_resist": 0.05086215684081064,
+      "signal": "NEUTRAL",
       "suggested_strike": 140.0,
       "levels": [
         {
@@ -1905,7 +2113,7 @@
           "touch_count": 8,
           "last_touch": "2026-12-09T14:30:00+00:00",
           "in_hvn": false,
-          "score": 25.947690703762962
+          "score": 25.934304926324916
         },
         {
           "price": 143.10962996764292,
@@ -1913,7 +2121,7 @@
           "touch_count": 5,
           "last_touch": "2026-12-03T16:45:00+00:00",
           "in_hvn": false,
-          "score": 16.77587252194478
+          "score": 16.762486744506734
         },
         {
           "price": 148.82670073742182,
@@ -1921,25 +2129,25 @@
           "touch_count": 5,
           "last_touch": "2026-11-06T20:00:00+00:00",
           "in_hvn": false,
-          "score": 15.99435737042963
+          "score": 15.980971592991583
         },
         {
-          "price": 126.87681038961038,
+          "price": 127.03517404528557,
           "level_type": "support",
-          "touch_count": 3,
-          "last_touch": "2026-12-15T18:45:00+00:00",
+          "touch_count": 4,
+          "last_touch": "2026-12-15T20:45:00+00:00",
           "in_hvn": false,
-          "score": 11.0
+          "score": 14.0
         }
       ]
     },
     {
       "symbol": "NEM",
-      "current_price": 103.08,
-      "nearest_support": 100.64518792742894,
+      "current_price": 103.255,
+      "nearest_support": 100.59703044871796,
       "nearest_resist": 104.83528585946915,
-      "pct_to_support": 0.024192036626000488,
-      "pct_to_resist": 0.016743273460637104,
+      "pct_to_support": 0.026421948435515777,
+      "pct_to_resist": 0.015073988175961265,
       "signal": "NEUTRAL",
       "suggested_strike": 105.0,
       "levels": [
@@ -1949,7 +2157,7 @@
           "touch_count": 9,
           "last_touch": "2026-12-09T15:15:00+00:00",
           "in_hvn": true,
-          "score": 30.948599793010438
+          "score": 30.93521401583266
         },
         {
           "price": 104.83528585946915,
@@ -1965,7 +2173,15 @@
           "touch_count": 5,
           "last_touch": "2026-12-11T14:30:00+00:00",
           "in_hvn": false,
-          "score": 17.0
+          "score": 16.99248674310539
+        },
+        {
+          "price": 100.59703044871796,
+          "level_type": "support",
+          "touch_count": 3,
+          "last_touch": "2026-12-16T14:30:00+00:00",
+          "in_hvn": false,
+          "score": 11.0
         },
         {
           "price": 94.00410760453063,
@@ -1973,25 +2189,17 @@
           "touch_count": 2,
           "last_touch": "2026-11-25T14:45:00+00:00",
           "in_hvn": false,
-          "score": 7.540721005131649
-        },
-        {
-          "price": 100.64518792742894,
-          "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-11-23T17:45:00+00:00",
-          "in_hvn": false,
-          "score": 7.486175550586195
+          "score": 7.527335227953872
         }
       ]
     },
     {
       "symbol": "FCX",
-      "current_price": 47.78,
+      "current_price": 48.235,
       "nearest_support": 45.604683785698676,
       "nearest_resist": 51.121868087428815,
-      "pct_to_support": 0.04769940352011585,
-      "pct_to_resist": 0.06537061755477203,
+      "pct_to_support": 0.05767644890734169,
+      "pct_to_resist": 0.05647031682198474,
       "signal": "NEUTRAL",
       "suggested_strike": 52.0,
       "levels": [
@@ -2001,7 +2209,7 @@
           "touch_count": 6,
           "last_touch": "2026-12-11T20:30:00+00:00",
           "in_hvn": true,
-          "score": 22.0
+          "score": 21.99975946892559
         },
         {
           "price": 66.41368708413823,
@@ -2009,15 +2217,15 @@
           "touch_count": 6,
           "last_touch": "2026-10-29T19:45:00+00:00",
           "in_hvn": false,
-          "score": 18.761327064196298
+          "score": 18.74794128710741
         },
         {
-          "price": 65.5508288077018,
+          "price": 54.54863087255141,
           "level_type": "resistance",
           "touch_count": 5,
-          "last_touch": "2026-11-02T15:45:00+00:00",
-          "in_hvn": true,
-          "score": 17.872842215711447
+          "last_touch": "2026-12-09T14:30:00+00:00",
+          "in_hvn": false,
+          "score": 16.934304923471043
         },
         {
           "price": 45.604683785698676,
@@ -2025,27 +2233,35 @@
           "touch_count": 3,
           "last_touch": "2026-11-25T14:45:00+00:00",
           "in_hvn": false,
-          "score": 10.540721003590235
+          "score": 10.527335226501346
         }
       ]
     },
     {
       "symbol": "CIFR",
-      "current_price": 6.295,
-      "nearest_support": 6.255320408463481,
+      "current_price": 6.555,
+      "nearest_support": 6.328127676285352,
       "nearest_resist": 6.9181235963880745,
-      "pct_to_support": 0.006343334784710981,
-      "pct_to_resist": 0.09007118587956495,
-      "signal": "BUY_ZONE",
+      "pct_to_support": 0.03585141377043496,
+      "pct_to_resist": 0.05248874081660816,
+      "signal": "NEUTRAL",
       "suggested_strike": 7.0,
       "levels": [
         {
-          "price": 6.179730632250846,
+          "price": 6.176804389666266,
+          "level_type": "support",
+          "touch_count": 7,
+          "last_touch": "2026-12-15T20:15:00+00:00",
+          "in_hvn": false,
+          "score": 23.0
+        },
+        {
+          "price": 6.328127676285352,
           "level_type": "support",
           "touch_count": 6,
-          "last_touch": "2026-12-15T17:15:00+00:00",
-          "in_hvn": false,
-          "score": 20.0
+          "last_touch": "2026-12-07T14:30:00+00:00",
+          "in_hvn": true,
+          "score": 21.87612310382963
         },
         {
           "price": 8.50991984814508,
@@ -2053,7 +2269,7 @@
           "touch_count": 5,
           "last_touch": "2026-10-28T15:15:00+00:00",
           "in_hvn": false,
-          "score": 15.726781607992592
+          "score": 15.713395831102357
         },
         {
           "price": 6.9181235963880745,
@@ -2069,7 +2285,7 @@
           "touch_count": 4,
           "last_touch": "2026-12-09T15:15:00+00:00",
           "in_hvn": false,
-          "score": 13.948599789810775
+          "score": 13.93521401292054
         },
         {
           "price": 6.255320408463481,
@@ -2077,26 +2293,18 @@
           "touch_count": 3,
           "last_touch": "2026-12-08T16:15:00+00:00",
           "in_hvn": false,
-          "score": 10.920721001931987
-        },
-        {
-          "price": 6.089116612386802,
-          "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-12-15T15:15:00+00:00",
-          "in_hvn": false,
-          "score": 8.0
+          "score": 10.90733522504175
         }
       ]
     },
     {
       "symbol": "B",
-      "current_price": 33.89,
+      "current_price": 33.99,
       "nearest_support": 33.63841800106796,
       "nearest_resist": 36.313692435047635,
-      "pct_to_support": 0.007479008047407338,
-      "pct_to_resist": 0.06674321096326857,
-      "signal": "BUY_ZONE",
+      "pct_to_support": 0.010451799455042102,
+      "pct_to_resist": 0.06398942875897012,
+      "signal": "NEUTRAL",
       "suggested_strike": 37.0,
       "levels": [
         {
@@ -2105,7 +2313,7 @@
           "touch_count": 9,
           "last_touch": "2026-11-06T18:45:00+00:00",
           "in_hvn": false,
-          "score": 27.99284221229394
+          "score": 27.97945643556094
         },
         {
           "price": 36.313692435047635,
@@ -2113,7 +2321,7 @@
           "touch_count": 6,
           "last_touch": "2026-12-08T19:00:00+00:00",
           "in_hvn": true,
-          "score": 21.92405433350606
+          "score": 21.910668556773064
         },
         {
           "price": 38.3611081605301,
@@ -2121,7 +2329,7 @@
           "touch_count": 6,
           "last_touch": "2026-12-04T19:00:00+00:00",
           "in_hvn": false,
-          "score": 19.807690697142423
+          "score": 19.794304920409427
         },
         {
           "price": 33.63841800106796,
@@ -2137,27 +2345,43 @@
           "touch_count": 3,
           "last_touch": "2026-11-24T16:00:00+00:00",
           "in_hvn": false,
-          "score": 10.51314524259697
+          "score": 10.499759465863972
         }
       ]
     },
     {
       "symbol": "USD",
-      "current_price": 35.23,
-      "nearest_support": 34.4904270804724,
+      "current_price": 39.15,
+      "nearest_support": 35.96,
       "nearest_resist": 41.16218084214058,
-      "pct_to_support": 0.02144284609181669,
-      "pct_to_resist": 0.14411726300146363,
+      "pct_to_support": 0.08870967741935477,
+      "pct_to_resist": 0.04888421363915128,
       "signal": "NEUTRAL",
       "suggested_strike": 42.0,
       "levels": [
+        {
+          "price": 35.24660401002507,
+          "level_type": "support",
+          "touch_count": 3,
+          "last_touch": "2026-12-15T20:45:00+00:00",
+          "in_hvn": false,
+          "score": 11.0
+        },
+        {
+          "price": 35.96,
+          "level_type": "support",
+          "touch_count": 3,
+          "last_touch": "2026-12-15T18:45:00+00:00",
+          "in_hvn": false,
+          "score": 11.0
+        },
         {
           "price": 41.16218084214058,
           "level_type": "resistance",
           "touch_count": 2,
           "last_touch": "2026-12-04T16:45:00+00:00",
           "in_hvn": false,
-          "score": 7.804963422754545
+          "score": 7.791577646244781
         },
         {
           "price": 47.30128900949796,
@@ -2165,7 +2389,7 @@
           "touch_count": 2,
           "last_touch": "2026-12-03T20:45:00+00:00",
           "in_hvn": false,
-          "score": 7.7807209985121215
+          "score": 7.767335222002357
         },
         {
           "price": 34.4904270804724,
@@ -2173,7 +2397,7 @@
           "touch_count": 2,
           "last_touch": "2026-11-25T14:30:00+00:00",
           "in_hvn": false,
-          "score": 7.540417968209091
+          "score": 7.527032191699327
         },
         {
           "price": 50.421,
@@ -2181,17 +2405,17 @@
           "touch_count": 2,
           "last_touch": "2026-11-18T17:30:00+00:00",
           "in_hvn": false,
-          "score": 7.340417968209091
+          "score": 7.327032191699327
         }
       ]
     },
     {
       "symbol": "SIVR",
-      "current_price": 40.605,
-      "nearest_support": 39.70204814599107,
+      "current_price": 40.16,
+      "nearest_support": 39.5674137364443,
       "nearest_resist": 41.09917021948523,
-      "pct_to_support": 0.02274320585901817,
-      "pct_to_resist": 0.012023849066688614,
+      "pct_to_support": 0.014976623630315336,
+      "pct_to_resist": 0.022851318274060214,
       "signal": "NEUTRAL",
       "suggested_strike": 42.0,
       "levels": [
@@ -2201,7 +2425,7 @@
           "touch_count": 6,
           "last_touch": "2026-10-28T19:45:00+00:00",
           "in_hvn": false,
-          "score": 18.732236148877778
+          "score": 18.718850372443097
         },
         {
           "price": 49.65623257778404,
@@ -2209,7 +2433,7 @@
           "touch_count": 5,
           "last_touch": "2026-11-06T18:45:00+00:00",
           "in_hvn": true,
-          "score": 17.99284220948384
+          "score": 17.979456433049158
         },
         {
           "price": 41.09917021948523,
@@ -2225,10 +2449,70 @@
           "touch_count": 3,
           "last_touch": "2026-11-24T16:00:00+00:00",
           "in_hvn": false,
-          "score": 10.51314523978687
+          "score": 10.499759463352188
         },
         {
-          "price": 39.70204814599107,
+          "price": 39.5674137364443,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-16T18:15:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
+        }
+      ]
+    },
+    {
+      "symbol": "SLV",
+      "current_price": 38.18,
+      "nearest_support": 37.74601092569441,
+      "nearest_resist": 39.064508910971846,
+      "pct_to_support": 0.011497614281941746,
+      "pct_to_resist": 0.02264226367180616,
+      "signal": "NEUTRAL",
+      "suggested_strike": 40.0,
+      "levels": [
+        {
+          "price": 39.064508910971846,
+          "level_type": "resistance",
+          "touch_count": 8,
+          "last_touch": "2026-12-15T20:00:00+00:00",
+          "in_hvn": true,
+          "score": 28.0
+        },
+        {
+          "price": 48.97662964037123,
+          "level_type": "resistance",
+          "touch_count": 7,
+          "last_touch": "2026-10-28T19:45:00+00:00",
+          "in_hvn": false,
+          "score": 21.71885037111111
+        },
+        {
+          "price": 47.73453823378694,
+          "level_type": "resistance",
+          "touch_count": 6,
+          "last_touch": "2026-11-11T13:15:00+00:00",
+          "in_hvn": false,
+          "score": 19.11824431050505
+        },
+        {
+          "price": 36.82980850607437,
+          "level_type": "support",
+          "touch_count": 3,
+          "last_touch": "2026-11-24T16:00:00+00:00",
+          "in_hvn": false,
+          "score": 10.499759462020203
+        },
+        {
+          "price": 37.341469449820295,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-16T16:30:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
+        },
+        {
+          "price": 37.74601092569441,
           "level_type": "support",
           "touch_count": 2,
           "last_touch": "2026-12-14T20:45:00+00:00",
@@ -2238,73 +2522,13 @@
       ]
     },
     {
-      "symbol": "SLV",
-      "current_price": 38.59,
-      "nearest_support": 38.56103654583511,
-      "nearest_resist": 39.06963456092037,
-      "pct_to_support": 0.0007511067325814242,
-      "pct_to_resist": 0.012276402538971384,
-      "signal": "BUY_ZONE",
-      "suggested_strike": 40.0,
-      "levels": [
-        {
-          "price": 39.06963456092037,
-          "level_type": "resistance",
-          "touch_count": 7,
-          "last_touch": "2026-12-15T18:00:00+00:00",
-          "in_hvn": true,
-          "score": 25.0
-        },
-        {
-          "price": 48.97662964037123,
-          "level_type": "resistance",
-          "touch_count": 7,
-          "last_touch": "2026-10-28T19:45:00+00:00",
-          "in_hvn": false,
-          "score": 21.732236147403704
-        },
-        {
-          "price": 47.73453823378694,
-          "level_type": "resistance",
-          "touch_count": 6,
-          "last_touch": "2026-11-11T13:15:00+00:00",
-          "in_hvn": false,
-          "score": 19.131630086797642
-        },
-        {
-          "price": 38.56103654583511,
-          "level_type": "support",
-          "touch_count": 3,
-          "last_touch": "2026-12-11T15:15:00+00:00",
-          "in_hvn": false,
-          "score": 11.0
-        },
-        {
-          "price": 36.82980850607437,
-          "level_type": "support",
-          "touch_count": 3,
-          "last_touch": "2026-11-24T16:00:00+00:00",
-          "in_hvn": false,
-          "score": 10.513145238312795
-        },
-        {
-          "price": 37.64089052750993,
-          "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-12-14T17:15:00+00:00",
-          "in_hvn": false,
-          "score": 8.0
-        }
-      ]
-    },
-    {
       "symbol": "IAU",
-      "current_price": 69.57,
-      "nearest_support": 68.64690767571622,
+      "current_price": 68.55,
+      "nearest_support": 67.97287941462191,
       "nearest_resist": 75.59951592094427,
-      "pct_to_support": 0.013446961495256324,
-      "pct_to_resist": 0.07975601229046819,
-      "signal": "NEUTRAL",
+      "pct_to_support": 0.008490453697830786,
+      "pct_to_resist": 0.0932481621749546,
+      "signal": "BUY_ZONE",
       "suggested_strike": 76.0,
       "levels": [
         {
@@ -2313,15 +2537,15 @@
           "touch_count": 11,
           "last_touch": "2026-11-09T20:15:00+00:00",
           "in_hvn": false,
-          "score": 34.081933115379464
+          "score": 34.06854733916162
         },
         {
-          "price": 67.97653388931259,
+          "price": 67.97287941462191,
           "level_type": "support",
-          "touch_count": 7,
-          "last_touch": "2026-12-01T20:45:00+00:00",
+          "touch_count": 9,
+          "last_touch": "2026-12-16T18:00:00+00:00",
           "in_hvn": false,
-          "score": 22.72253917598552
+          "score": 29.0
         },
         {
           "price": 76.25725134763766,
@@ -2329,7 +2553,7 @@
           "touch_count": 7,
           "last_touch": "2026-11-06T16:45:00+00:00",
           "in_hvn": false,
-          "score": 21.99041796386431
+          "score": 21.977032187646465
         },
         {
           "price": 75.59951592094427,
@@ -2337,15 +2561,7 @@
           "touch_count": 6,
           "last_touch": "2026-11-10T20:45:00+00:00",
           "in_hvn": true,
-          "score": 21.11163008507643
-        },
-        {
-          "price": 68.64690767571622,
-          "level_type": "support",
-          "touch_count": 5,
-          "last_touch": "2026-12-14T19:45:00+00:00",
-          "in_hvn": false,
-          "score": 17.0
+          "score": 21.098244308858586
         },
         {
           "price": 65.81500901858074,
@@ -2353,19 +2569,19 @@
           "touch_count": 2,
           "last_touch": "2026-11-20T20:30:00+00:00",
           "in_hvn": false,
-          "score": 7.402236145682492
+          "score": 7.388850369464647
         }
       ]
     },
     {
       "symbol": "GLDM",
-      "current_price": 73.21,
-      "nearest_support": 72.44535133389839,
-      "nearest_resist": 79.81793133559192,
-      "pct_to_support": 0.01055483412009923,
-      "pct_to_resist": 0.08278755443822634,
-      "signal": "NEUTRAL",
-      "suggested_strike": 80.0,
+      "current_price": 72.17,
+      "nearest_support": 71.43591805395596,
+      "nearest_resist": 72.26736657230641,
+      "pct_to_support": 0.010276090320412577,
+      "pct_to_resist": 0.0013473103687678145,
+      "signal": "CALL_ZONE",
+      "suggested_strike": 73.0,
       "levels": [
         {
           "price": 81.80470443491879,
@@ -2373,7 +2589,23 @@
           "touch_count": 12,
           "last_touch": "2026-11-09T20:15:00+00:00",
           "in_hvn": false,
-          "score": 37.0819331136064
+          "score": 37.06854733764478
+        },
+        {
+          "price": 71.43591805395596,
+          "level_type": "support",
+          "touch_count": 9,
+          "last_touch": "2026-12-16T18:00:00+00:00",
+          "in_hvn": false,
+          "score": 29.0
+        },
+        {
+          "price": 72.26736657230641,
+          "level_type": "resistance",
+          "touch_count": 8,
+          "last_touch": "2026-12-16T14:30:00+00:00",
+          "in_hvn": true,
+          "score": 28.0
         },
         {
           "price": 79.81793133559192,
@@ -2381,52 +2613,36 @@
           "touch_count": 8,
           "last_touch": "2026-11-10T20:45:00+00:00",
           "in_hvn": false,
-          "score": 25.111630083303368
+          "score": 25.09824430734175
         },
         {
-          "price": 80.51515197345238,
-          "level_type": "resistance",
-          "touch_count": 6,
-          "last_touch": "2026-11-06T19:00:00+00:00",
-          "in_hvn": false,
-          "score": 18.99314523481852
-        },
-        {
-          "price": 71.37093055226357,
+          "price": 69.2960507725501,
           "level_type": "support",
-          "touch_count": 5,
-          "last_touch": "2026-12-01T20:45:00+00:00",
+          "touch_count": 2,
+          "last_touch": "2026-11-20T20:30:00+00:00",
           "in_hvn": false,
-          "score": 16.722539174212457
-        },
-        {
-          "price": 71.74068783366114,
-          "level_type": "support",
-          "touch_count": 3,
-          "last_touch": "2026-12-04T13:00:00+00:00",
-          "in_hvn": true,
-          "score": 12.800417962091245
-        },
-        {
-          "price": 72.44535133389839,
-          "level_type": "support",
-          "touch_count": 3,
-          "last_touch": "2026-12-14T19:45:00+00:00",
-          "in_hvn": false,
-          "score": 11.0
+          "score": 7.3888503679478115
         }
       ]
     },
     {
       "symbol": "HOVR",
-      "current_price": 1.25,
+      "current_price": 1.22,
       "nearest_support": 1.16,
-      "nearest_resist": 1.306048951048951,
-      "pct_to_support": 0.0775862068965518,
-      "pct_to_resist": 0.04291489304741251,
+      "nearest_resist": 1.24,
+      "pct_to_support": 0.05172413793103453,
+      "pct_to_resist": 0.01612903225806453,
       "signal": "NEUTRAL",
       "suggested_strike": 1.5,
       "levels": [
+        {
+          "price": 1.24,
+          "level_type": "resistance",
+          "touch_count": 3,
+          "last_touch": "2026-11-30T17:15:00+00:00",
+          "in_hvn": false,
+          "score": 10.675820063338048
+        },
         {
           "price": 1.306048951048951,
           "level_type": "resistance",
@@ -2444,20 +2660,12 @@
           "score": 8.0
         },
         {
-          "price": 1.46,
-          "level_type": "resistance",
-          "touch_count": 2,
-          "last_touch": "2026-12-04T17:00:00+00:00",
-          "in_hvn": false,
-          "score": 7.805266445282491
-        },
-        {
           "price": 1.055,
           "level_type": "support",
           "touch_count": 2,
           "last_touch": "2026-11-25T20:45:00+00:00",
           "in_hvn": false,
-          "score": 7.5479937180097645
+          "score": 7.534607942125926
         },
         {
           "price": 1.16,
@@ -2465,27 +2673,27 @@
           "touch_count": 2,
           "last_touch": "2026-11-02T20:45:00+00:00",
           "in_hvn": false,
-          "score": 6.8789028089188555
+          "score": 6.865517033035017
         }
       ]
     },
     {
       "symbol": "BWXT",
-      "current_price": 126.25,
-      "nearest_support": 126.08433285849952,
-      "nearest_resist": 128.0294370380148,
-      "pct_to_support": 0.0013139391528240152,
-      "pct_to_resist": 0.013898655490349852,
-      "signal": "BUY_ZONE",
-      "suggested_strike": 129.0,
+      "current_price": 128.91,
+      "nearest_support": 127.1188642553655,
+      "nearest_resist": 129.01276393340916,
+      "pct_to_support": 0.014090243451486005,
+      "pct_to_resist": 0.000796540824923392,
+      "signal": "CALL_ZONE",
+      "suggested_strike": 130.0,
       "levels": [
         {
-          "price": 128.0294370380148,
-          "level_type": "resistance",
-          "touch_count": 7,
-          "last_touch": "2026-12-14T18:30:00+00:00",
+          "price": 126.10465930634548,
+          "level_type": "support",
+          "touch_count": 6,
+          "last_touch": "2026-12-16T18:15:00+00:00",
           "in_hvn": false,
-          "score": 23.0
+          "score": 20.0
         },
         {
           "price": 133.2495155935849,
@@ -2493,13 +2701,13 @@
           "touch_count": 6,
           "last_touch": "2026-12-03T19:00:00+00:00",
           "in_hvn": false,
-          "score": 19.778599777359595
+          "score": 19.76521400149293
         },
         {
-          "price": 126.08433285849952,
-          "level_type": "support",
+          "price": 129.01276393340916,
+          "level_type": "resistance",
           "touch_count": 5,
-          "last_touch": "2026-12-14T17:15:00+00:00",
+          "last_touch": "2026-12-16T19:15:00+00:00",
           "in_hvn": false,
           "score": 17.0
         },
@@ -2517,95 +2725,119 @@
           "touch_count": 5,
           "last_touch": "2026-11-30T20:45:00+00:00",
           "in_hvn": false,
-          "score": 16.69344826220808
+          "score": 16.680062486341413
         },
         {
-          "price": 117.66470916883513,
+          "price": 127.1188642553655,
           "level_type": "support",
           "touch_count": 4,
-          "last_touch": "2026-11-18T19:00:00+00:00",
-          "in_hvn": false,
-          "score": 13.34223614099596
+          "last_touch": "2026-12-15T15:15:00+00:00",
+          "in_hvn": true,
+          "score": 16.0
         }
       ]
     },
     {
       "symbol": "SOXX",
-      "current_price": 128.79,
-      "nearest_support": 127.99445600424191,
-      "nearest_resist": 134.39696757042503,
-      "pct_to_support": 0.0062154566736212025,
-      "pct_to_resist": 0.04171945001279101,
-      "signal": "BUY_ZONE",
-      "suggested_strike": 135.0,
+      "current_price": 137.75,
+      "nearest_support": 130.7489414352102,
+      "nearest_resist": 140.242322971505,
+      "pct_to_support": 0.05354581450480812,
+      "pct_to_resist": 0.017771546553827337,
+      "signal": "NEUTRAL",
+      "suggested_strike": 141.0,
       "levels": [
+        {
+          "price": 129.64073966219422,
+          "level_type": "support",
+          "touch_count": 8,
+          "last_touch": "2026-12-15T18:30:00+00:00",
+          "in_hvn": false,
+          "score": 26.0
+        },
+        {
+          "price": 130.7489414352102,
+          "level_type": "support",
+          "touch_count": 6,
+          "last_touch": "2026-12-14T17:15:00+00:00",
+          "in_hvn": true,
+          "score": 22.0
+        },
         {
           "price": 140.242322971505,
           "level_type": "resistance",
           "touch_count": 5,
           "last_touch": "2026-12-04T19:30:00+00:00",
           "in_hvn": true,
-          "score": 18.808296745414477
+          "score": 18.79491096973367
         },
         {
-          "price": 134.39696757042503,
-          "level_type": "resistance",
+          "price": 128.35928120587675,
+          "level_type": "support",
           "touch_count": 5,
-          "last_touch": "2026-12-11T18:00:00+00:00",
+          "last_touch": "2026-12-15T20:45:00+00:00",
           "in_hvn": false,
           "score": 17.0
         },
         {
-          "price": 136.96148251886675,
+          "price": 143.36746112617246,
           "level_type": "resistance",
           "touch_count": 5,
-          "last_touch": "2026-12-14T14:45:00+00:00",
+          "last_touch": "2026-12-02T17:45:00+00:00",
           "in_hvn": false,
-          "score": 17.0
+          "score": 16.73460793943064
         },
         {
-          "price": 127.99445600424191,
-          "level_type": "support",
-          "touch_count": 3,
-          "last_touch": "2026-12-10T21:45:00+00:00",
+          "price": 148.37153061537046,
+          "level_type": "resistance",
+          "touch_count": 4,
+          "last_touch": "2026-12-03T21:15:00+00:00",
           "in_hvn": false,
-          "score": 10.985569472687205
-        },
-        {
-          "price": 125.28,
-          "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-11-25T20:30:00+00:00",
-          "in_hvn": false,
-          "score": 7.547690684808417
+          "score": 13.767941272763974
         }
       ]
     },
     {
       "symbol": "SOXL",
-      "current_price": 30.42,
-      "nearest_support": null,
-      "nearest_resist": 33.1365904355412,
-      "pct_to_support": null,
-      "pct_to_resist": 0.08198159194518322,
+      "current_price": 36.71,
+      "nearest_support": 32.749183481845236,
+      "nearest_resist": 46.435718298719536,
+      "pct_to_support": 0.12094397774376495,
+      "pct_to_resist": 0.20944476913556695,
       "signal": "NEUTRAL",
-      "suggested_strike": 34.0,
+      "suggested_strike": 47.0,
       "levels": [
+        {
+          "price": 32.00037081474699,
+          "level_type": "support",
+          "touch_count": 4,
+          "last_touch": "2026-12-09T20:15:00+00:00",
+          "in_hvn": true,
+          "score": 15.941274604405388
+        },
         {
           "price": 104.57361702458857,
           "level_type": "resistance",
           "touch_count": 5,
           "last_touch": "2026-10-28T14:00:00+00:00",
           "in_hvn": false,
-          "score": 15.72526644042963
+          "score": 15.711880665011448
         },
         {
-          "price": 33.1365904355412,
-          "level_type": "resistance",
-          "touch_count": 2,
-          "last_touch": "2026-12-15T14:30:00+00:00",
+          "price": 31.657979770292805,
+          "level_type": "support",
+          "touch_count": 3,
+          "last_touch": "2026-12-14T17:15:00+00:00",
           "in_hvn": true,
-          "score": 10.0
+          "score": 13.0
+        },
+        {
+          "price": 32.749183481845236,
+          "level_type": "support",
+          "touch_count": 3,
+          "last_touch": "2026-12-16T16:30:00+00:00",
+          "in_hvn": true,
+          "score": 13.0
         },
         {
           "price": 48.549556662802765,
@@ -2613,17 +2845,25 @@
           "touch_count": 2,
           "last_touch": "2026-12-03T16:00:00+00:00",
           "in_hvn": true,
-          "score": 9.774963410126599
+          "score": 9.761577634708416
+        },
+        {
+          "price": 46.435718298719536,
+          "level_type": "resistance",
+          "touch_count": 2,
+          "last_touch": "2026-12-01T20:30:00+00:00",
+          "in_hvn": true,
+          "score": 9.708850361981145
         }
       ]
     },
     {
       "symbol": "TFC",
-      "current_price": 40.25,
+      "current_price": 40.85,
       "nearest_support": null,
       "nearest_resist": 47.26556403121979,
       "pct_to_support": null,
-      "pct_to_resist": 0.14842865360891236,
+      "pct_to_resist": 0.13573442235836194,
       "signal": "NEUTRAL",
       "suggested_strike": 48.0,
       "levels": [
@@ -2633,7 +2873,7 @@
           "touch_count": 8,
           "last_touch": "2026-11-30T20:15:00+00:00",
           "in_hvn": true,
-          "score": 27.692842196198317
+          "score": 27.679456419714814
         },
         {
           "price": 50.24296282642581,
@@ -2641,7 +2881,7 @@
           "touch_count": 8,
           "last_touch": "2026-11-16T14:30:00+00:00",
           "in_hvn": true,
-          "score": 27.278599771955893
+          "score": 27.26521399547239
         },
         {
           "price": 47.26556403121979,
@@ -2649,17 +2889,17 @@
           "touch_count": 5,
           "last_touch": "2026-11-24T15:00:00+00:00",
           "in_hvn": false,
-          "score": 16.511933105289227
+          "score": 16.498547328805724
         }
       ]
     },
     {
       "symbol": "JPM",
-      "current_price": 290.485,
-      "nearest_support": null,
+      "current_price": 291.72,
+      "nearest_support": 288.4618687680339,
       "nearest_resist": 318.30219532609703,
-      "pct_to_support": null,
-      "pct_to_resist": 0.08739240801527812,
+      "pct_to_support": 0.011294842004182272,
+      "pct_to_resist": 0.08351244734226179,
       "signal": "NEUTRAL",
       "suggested_strike": 320.0,
       "levels": [
@@ -2669,7 +2909,7 @@
           "touch_count": 11,
           "last_touch": "2026-11-11T16:30:00+00:00",
           "in_hvn": true,
-          "score": 36.13556946741616
+          "score": 36.12218369101347
         },
         {
           "price": 336.37531916986325,
@@ -2677,7 +2917,7 @@
           "touch_count": 11,
           "last_touch": "2026-11-06T19:00:00+00:00",
           "in_hvn": true,
-          "score": 35.99314522499192
+          "score": 35.97975944858923
         },
         {
           "price": 318.30219532609703,
@@ -2685,17 +2925,25 @@
           "touch_count": 8,
           "last_touch": "2026-12-04T19:45:00+00:00",
           "in_hvn": false,
-          "score": 25.808599770446463
+          "score": 25.79521399404377
+        },
+        {
+          "price": 288.4618687680339,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-16T14:45:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
         }
       ]
     },
     {
       "symbol": "BAC",
-      "current_price": 44.2,
-      "nearest_support": null,
+      "current_price": 44.805,
+      "nearest_support": 43.59595677788187,
       "nearest_resist": 48.70905380102625,
-      "pct_to_support": null,
-      "pct_to_resist": 0.09257116386299515,
+      "pct_to_support": 0.02773292092838145,
+      "pct_to_resist": 0.08015047504256788,
       "signal": "NEUTRAL",
       "suggested_strike": 49.0,
       "levels": [
@@ -2705,7 +2953,7 @@
           "touch_count": 19,
           "last_touch": "2026-11-13T20:45:00+00:00",
           "in_hvn": false,
-          "score": 58.19890279929394
+          "score": 58.18551702290539
         },
         {
           "price": 49.28039839425375,
@@ -2713,7 +2961,7 @@
           "touch_count": 8,
           "last_touch": "2026-12-02T18:15:00+00:00",
           "in_hvn": false,
-          "score": 25.74859976899091
+          "score": 25.735213992602358
         },
         {
           "price": 48.70905380102625,
@@ -2721,18 +2969,26 @@
           "touch_count": 8,
           "last_touch": "2026-11-25T18:45:00+00:00",
           "in_hvn": false,
-          "score": 25.545569465960607
+          "score": 25.532183689572054
+        },
+        {
+          "price": 43.59595677788187,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-16T14:45:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
         }
       ]
     },
     {
       "symbol": "COF",
-      "current_price": 163.98,
-      "nearest_support": null,
+      "current_price": 163.05,
+      "nearest_support": 162.4370001406074,
       "nearest_resist": 180.08932232038222,
-      "pct_to_support": null,
-      "pct_to_resist": 0.0894518459663225,
-      "signal": "NEUTRAL",
+      "pct_to_support": 0.003773769885321582,
+      "pct_to_resist": 0.0946159500232276,
+      "signal": "BUY_ZONE",
       "suggested_strike": 181.0,
       "levels": [
         {
@@ -2741,7 +2997,7 @@
           "touch_count": 7,
           "last_touch": "2026-10-30T16:30:00+00:00",
           "in_hvn": true,
-          "score": 23.7864785552734
+          "score": 23.77309277902862
         },
         {
           "price": 186.5326954815112,
@@ -2749,26 +3005,34 @@
           "touch_count": 6,
           "last_touch": "2026-12-02T14:45:00+00:00",
           "in_hvn": false,
-          "score": 19.74435734315219
+          "score": 19.730971566907407
         },
         {
           "price": 180.08932232038222,
           "level_type": "resistance",
           "touch_count": 5,
           "last_touch": "2026-12-09T14:45:00+00:00",
-          "in_hvn": true,
-          "score": 18.94799370678855
+          "in_hvn": false,
+          "score": 16.93460793054377
+        },
+        {
+          "price": 162.4370001406074,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-16T18:00:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
         }
       ]
     },
     {
       "symbol": "INTC",
-      "current_price": 51.32,
-      "nearest_support": null,
+      "current_price": 54.235,
+      "nearest_support": 54.006294899294005,
       "nearest_resist": 59.60616491758425,
-      "pct_to_support": null,
-      "pct_to_resist": 0.13901523322363207,
-      "signal": "NEUTRAL",
+      "pct_to_support": 0.004234785984346135,
+      "pct_to_resist": 0.09011089582781931,
+      "signal": "BUY_ZONE",
       "suggested_strike": 60.0,
       "levels": [
         {
@@ -2777,7 +3041,7 @@
           "touch_count": 6,
           "last_touch": "2026-12-04T19:30:00+00:00",
           "in_hvn": false,
-          "score": 19.80829673532727
+          "score": 19.7949109593367
         },
         {
           "price": 93.47739073734868,
@@ -2785,7 +3049,15 @@
           "touch_count": 6,
           "last_touch": "2026-10-29T15:30:00+00:00",
           "in_hvn": false,
-          "score": 18.75617552320606
+          "score": 18.74278974721549
+        },
+        {
+          "price": 53.41437384114366,
+          "level_type": "support",
+          "touch_count": 5,
+          "last_touch": "2026-11-25T20:30:00+00:00",
+          "in_hvn": true,
+          "score": 18.53430489873064
         },
         {
           "price": 59.60616491758425,
@@ -2793,19 +3065,35 @@
           "touch_count": 5,
           "last_touch": "2026-11-30T17:45:00+00:00",
           "in_hvn": false,
-          "score": 16.689811886842424
+          "score": 16.676426110851853
+        },
+        {
+          "price": 54.006294899294005,
+          "level_type": "support",
+          "touch_count": 4,
+          "last_touch": "2026-12-14T14:30:00+00:00",
+          "in_hvn": true,
+          "score": 16.0
+        },
+        {
+          "price": 51.593138330494035,
+          "level_type": "support",
+          "touch_count": 4,
+          "last_touch": "2026-12-16T16:00:00+00:00",
+          "in_hvn": false,
+          "score": 14.0
         }
       ]
     },
     {
       "symbol": "CLS",
-      "current_price": 203.38,
-      "nearest_support": 201.94702129614504,
-      "nearest_resist": 207.3126620393998,
-      "pct_to_support": 0.007095815004637115,
-      "pct_to_resist": 0.018969714636399838,
-      "signal": "BUY_ZONE",
-      "suggested_strike": 210.0,
+      "current_price": 230.05,
+      "nearest_support": 218.3653717026379,
+      "nearest_resist": 236.7828279795857,
+      "pct_to_support": 0.05350952949295375,
+      "pct_to_resist": 0.028434612581644498,
+      "signal": "NEUTRAL",
+      "suggested_strike": 240.0,
       "levels": [
         {
           "price": 201.94702129614504,
@@ -2816,36 +3104,20 @@
           "score": 19.0
         },
         {
-          "price": 207.3126620393998,
-          "level_type": "resistance",
-          "touch_count": 3,
-          "last_touch": "2026-12-14T19:00:00+00:00",
+          "price": 203.70180718918323,
+          "level_type": "support",
+          "touch_count": 4,
+          "last_touch": "2026-12-15T20:15:00+00:00",
           "in_hvn": true,
-          "score": 13.0
+          "score": 16.0
         },
         {
-          "price": 197.44764517639715,
+          "price": 218.3653717026379,
           "level_type": "support",
-          "touch_count": 3,
-          "last_touch": "2026-12-11T15:00:00+00:00",
+          "touch_count": 4,
+          "last_touch": "2026-11-30T20:15:00+00:00",
           "in_hvn": false,
-          "score": 11.0
-        },
-        {
-          "price": 199.1438592825129,
-          "level_type": "support",
-          "touch_count": 3,
-          "last_touch": "2026-12-11T20:15:00+00:00",
-          "in_hvn": false,
-          "score": 11.0
-        },
-        {
-          "price": 210.691531862286,
-          "level_type": "resistance",
-          "touch_count": 3,
-          "last_touch": "2026-12-15T18:00:00+00:00",
-          "in_hvn": false,
-          "score": 11.0
+          "score": 13.67945641212155
         },
         {
           "price": 236.7828279795857,
@@ -2853,35 +3125,43 @@
           "touch_count": 3,
           "last_touch": "2026-11-17T19:00:00+00:00",
           "in_hvn": false,
-          "score": 10.313145218349158
+          "score": 10.299759442424579
+        },
+        {
+          "price": 307.80490218402235,
+          "level_type": "resistance",
+          "touch_count": 3,
+          "last_touch": "2026-10-28T18:30:00+00:00",
+          "in_hvn": false,
+          "score": 9.717335200000337
+        },
+        {
+          "price": 259.9402634612218,
+          "level_type": "resistance",
+          "touch_count": 2,
+          "last_touch": "2026-11-13T14:15:00+00:00",
+          "in_hvn": true,
+          "score": 9.177638230303367
         }
       ]
     },
     {
       "symbol": "AVGO",
-      "current_price": 351.11,
+      "current_price": 364.16,
       "nearest_support": 334.40645653113467,
-      "nearest_resist": 351.9752162178703,
-      "pct_to_support": 0.04994982346374098,
-      "pct_to_resist": 0.00245817369520336,
+      "nearest_resist": 365.71613482430837,
+      "pct_to_support": 0.08897418960598082,
+      "pct_to_resist": 0.0042550346460812245,
       "signal": "CALL_ZONE",
-      "suggested_strike": 355.0,
+      "suggested_strike": 370.0,
       "levels": [
-        {
-          "price": 355.30743325515374,
-          "level_type": "resistance",
-          "touch_count": 6,
-          "last_touch": "2026-12-15T16:45:00+00:00",
-          "in_hvn": false,
-          "score": 20.0
-        },
         {
           "price": 321.95817796123447,
           "level_type": "support",
           "touch_count": 6,
           "last_touch": "2026-12-10T20:45:00+00:00",
           "in_hvn": false,
-          "score": 19.984357337984175
+          "score": 19.970971562129293
         },
         {
           "price": 334.40645653113467,
@@ -2889,7 +3169,7 @@
           "touch_count": 6,
           "last_touch": "2026-12-02T15:15:00+00:00",
           "in_hvn": false,
-          "score": 19.744963398590237
+          "score": 19.731577622735355
         },
         {
           "price": 331.22845447945645,
@@ -2897,35 +3177,35 @@
           "touch_count": 6,
           "last_touch": "2026-11-17T15:45:00+00:00",
           "in_hvn": false,
-          "score": 19.30920582283266
+          "score": 19.295820046977777
         },
         {
-          "price": 351.9752162178703,
+          "price": 365.71613482430837,
           "level_type": "resistance",
-          "touch_count": 4,
-          "last_touch": "2026-12-11T19:00:00+00:00",
+          "touch_count": 5,
+          "last_touch": "2026-12-16T14:30:00+00:00",
           "in_hvn": false,
-          "score": 14.0
+          "score": 17.0
         },
         {
-          "price": 365.7862380600756,
+          "price": 369.4537515144572,
           "level_type": "resistance",
-          "touch_count": 4,
-          "last_touch": "2026-12-14T14:30:00+00:00",
+          "touch_count": 2,
+          "last_touch": "2026-11-19T14:45:00+00:00",
           "in_hvn": false,
-          "score": 14.0
+          "score": 7.352789743947475
         }
       ]
     },
     {
       "symbol": "CBRS",
-      "current_price": 109.01,
-      "nearest_support": 108.70216339846105,
-      "nearest_resist": 109.29596310624157,
-      "pct_to_support": 0.0028319270924768935,
-      "pct_to_resist": 0.0026164105069790703,
-      "signal": "BUY_ZONE",
-      "suggested_strike": 110.0,
+      "current_price": 128.21,
+      "nearest_support": 108.27270379545666,
+      "nearest_resist": null,
+      "pct_to_support": 0.18413963543579626,
+      "pct_to_resist": null,
+      "signal": "NEUTRAL",
+      "suggested_strike": null,
       "levels": [
         {
           "price": 101.68076827670781,
@@ -2936,20 +3216,12 @@
           "score": 22.0
         },
         {
-          "price": 110.73385867151877,
-          "level_type": "resistance",
+          "price": 108.27270379545666,
+          "level_type": "support",
           "touch_count": 6,
-          "last_touch": "2026-11-13T19:15:00+00:00",
-          "in_hvn": false,
-          "score": 19.197084608844783
-        },
-        {
-          "price": 109.29596310624157,
-          "level_type": "resistance",
-          "touch_count": 5,
-          "last_touch": "2026-12-10T14:30:00+00:00",
-          "in_hvn": false,
-          "score": 16.97678157854175
+          "last_touch": "2026-12-15T20:15:00+00:00",
+          "in_hvn": true,
+          "score": 22.0
         },
         {
           "price": 95.36993204549123,
@@ -2957,43 +3229,35 @@
           "touch_count": 4,
           "last_touch": "2026-12-09T14:30:00+00:00",
           "in_hvn": false,
-          "score": 13.947690669450841
-        },
-        {
-          "price": 108.70216339846105,
-          "level_type": "support",
-          "touch_count": 3,
-          "last_touch": "2026-10-26T16:45:00+00:00",
-          "in_hvn": true,
-          "score": 11.670417942178114
-        },
-        {
-          "price": 118.07522752906472,
-          "level_type": "resistance",
-          "touch_count": 3,
-          "last_touch": "2026-10-28T15:00:00+00:00",
-          "in_hvn": false,
-          "score": 9.72647854823872
+          "score": 13.93430489379697
         }
       ]
     },
     {
       "symbol": "QCOM",
-      "current_price": 145.95,
-      "nearest_support": null,
+      "current_price": 157.09,
+      "nearest_support": 155.8818240380929,
       "nearest_resist": 165.59701439920556,
-      "pct_to_support": null,
-      "pct_to_resist": 0.11864353032260845,
-      "signal": "NEUTRAL",
+      "pct_to_support": 0.007750589071961717,
+      "pct_to_resist": 0.05137178608001746,
+      "signal": "BUY_ZONE",
       "suggested_strike": 166.0,
       "levels": [
+        {
+          "price": 155.8818240380929,
+          "level_type": "support",
+          "touch_count": 7,
+          "last_touch": "2026-12-09T14:30:00+00:00",
+          "in_hvn": false,
+          "score": 22.934304892305725
+        },
         {
           "price": 175.7780509361487,
           "level_type": "resistance",
           "touch_count": 6,
           "last_touch": "2026-11-09T18:45:00+00:00",
           "in_hvn": false,
-          "score": 19.080114910240404
+          "score": 19.066729134729968
         },
         {
           "price": 165.59701439920556,
@@ -3001,7 +3265,7 @@
           "touch_count": 5,
           "last_touch": "2026-12-04T19:30:00+00:00",
           "in_hvn": true,
-          "score": 18.80829672842222
+          "score": 18.794910952911785
         },
         {
           "price": 167.22463993517525,
@@ -3009,27 +3273,43 @@
           "touch_count": 5,
           "last_touch": "2026-12-04T16:45:00+00:00",
           "in_hvn": false,
-          "score": 16.80496339508889
+          "score": 16.79157761957845
+        },
+        {
+          "price": 153.70849561976567,
+          "level_type": "support",
+          "touch_count": 4,
+          "last_touch": "2026-12-10T19:00:00+00:00",
+          "in_hvn": false,
+          "score": 13.968850346851179
+        },
+        {
+          "price": 148.94982124577672,
+          "level_type": "support",
+          "touch_count": 3,
+          "last_touch": "2026-12-14T17:30:00+00:00",
+          "in_hvn": false,
+          "score": 11.0
         }
       ]
     },
     {
       "symbol": "HONA",
-      "current_price": 163.175,
-      "nearest_support": 162.91735461235135,
-      "nearest_resist": 163.2304501347981,
-      "pct_to_support": 0.0015814483868935366,
-      "pct_to_resist": 0.00033970460016682913,
-      "signal": "BUY_ZONE",
-      "suggested_strike": 164.0,
+      "current_price": 166.64,
+      "nearest_support": 163.92830717185387,
+      "nearest_resist": 167.59769960502186,
+      "pct_to_support": 0.016541943700445316,
+      "pct_to_resist": 0.005714276551998547,
+      "signal": "CALL_ZONE",
+      "suggested_strike": 168.0,
       "levels": [
         {
-          "price": 167.6061891985128,
+          "price": 167.59769960502186,
           "level_type": "resistance",
-          "touch_count": 9,
-          "last_touch": "2026-11-30T17:45:00+00:00",
+          "touch_count": 10,
+          "last_touch": "2026-12-16T18:45:00+00:00",
           "in_hvn": false,
-          "score": 28.689811878480473
+          "score": 32.0
         },
         {
           "price": 162.91735461235135,
@@ -3037,15 +3317,15 @@
           "touch_count": 8,
           "last_touch": "2026-12-11T14:30:00+00:00",
           "in_hvn": false,
-          "score": 26.0
+          "score": 25.992486709036026
         },
         {
-          "price": 163.2304501347981,
-          "level_type": "resistance",
-          "touch_count": 8,
-          "last_touch": "2026-12-14T19:30:00+00:00",
-          "in_hvn": false,
-          "score": 26.0
+          "price": 163.92830717185387,
+          "level_type": "support",
+          "touch_count": 7,
+          "last_touch": "2026-12-10T17:00:00+00:00",
+          "in_hvn": true,
+          "score": 24.966426102975422
         },
         {
           "price": 156.3515286245658,
@@ -3053,33 +3333,33 @@
           "touch_count": 7,
           "last_touch": "2026-11-19T20:45:00+00:00",
           "in_hvn": false,
-          "score": 22.373448242116837
+          "score": 22.360062466611783
         },
         {
-          "price": 166.45958407948706,
+          "price": 168.79097186051789,
           "level_type": "resistance",
           "touch_count": 6,
-          "last_touch": "2026-12-15T16:15:00+00:00",
-          "in_hvn": true,
-          "score": 22.0
+          "last_touch": "2026-12-09T15:45:00+00:00",
+          "in_hvn": false,
+          "score": 19.93582004236936
         },
         {
-          "price": 153.11755884505155,
-          "level_type": "support",
-          "touch_count": 6,
-          "last_touch": "2026-11-24T14:30:00+00:00",
+          "price": 171.18060389957267,
+          "level_type": "resistance",
+          "touch_count": 4,
+          "last_touch": "2026-12-09T20:45:00+00:00",
           "in_hvn": false,
-          "score": 19.511327029995623
+          "score": 13.941880648429967
         }
       ]
     },
     {
       "symbol": "CNK",
-      "current_price": 37.58,
-      "nearest_support": 37.00722803980961,
+      "current_price": 36.255,
+      "nearest_support": null,
       "nearest_resist": 39.193298186419234,
-      "pct_to_support": 0.015477299720320631,
-      "pct_to_resist": 0.04116260332941961,
+      "pct_to_support": null,
+      "pct_to_resist": 0.07496940350473932,
       "signal": "NEUTRAL",
       "suggested_strike": 40.0,
       "levels": [
@@ -3089,7 +3369,7 @@
           "touch_count": 11,
           "last_touch": "2026-12-11T20:30:00+00:00",
           "in_hvn": false,
-          "score": 35.0
+          "score": 34.99975943468754
         },
         {
           "price": 39.610765975377404,
@@ -3097,7 +3377,7 @@
           "touch_count": 11,
           "last_touch": "2026-12-09T15:30:00+00:00",
           "in_hvn": false,
-          "score": 34.94890278583333
+          "score": 34.93551701044512
         },
         {
           "price": 39.193298186419234,
@@ -3105,35 +3385,19 @@
           "touch_count": 8,
           "last_touch": "2026-12-04T15:45:00+00:00",
           "in_hvn": false,
-          "score": 25.80375127068182
-        },
-        {
-          "price": 37.00722803980961,
-          "level_type": "support",
-          "touch_count": 3,
-          "last_touch": "2026-12-02T19:15:00+00:00",
-          "in_hvn": false,
-          "score": 10.749811876742424
-        },
-        {
-          "price": 36.581256758731556,
-          "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-12-03T14:30:00+00:00",
-          "in_hvn": false,
-          "score": 7.773145210075757
+          "score": 25.790365495293603
         }
       ]
     },
     {
       "symbol": "CRWD",
-      "current_price": 231.75,
-      "nearest_support": 228.42503657902554,
-      "nearest_resist": 234.40904063515305,
-      "pct_to_support": 0.014556037598900227,
-      "pct_to_resist": 0.011343592499453648,
-      "signal": "NEUTRAL",
-      "suggested_strike": 235.0,
+      "current_price": 235.575,
+      "nearest_support": 228.35982235625252,
+      "nearest_resist": 236.38086470623702,
+      "pct_to_support": 0.03159565272603618,
+      "pct_to_resist": 0.0034091791111709566,
+      "signal": "CALL_ZONE",
+      "suggested_strike": 240.0,
       "levels": [
         {
           "price": 218.19631780824378,
@@ -3141,15 +3405,23 @@
           "touch_count": 7,
           "last_touch": "2026-11-17T20:45:00+00:00",
           "in_hvn": false,
-          "score": 22.315266420610776
+          "score": 22.30188064523367
         },
         {
-          "price": 234.40904063515305,
+          "price": 238.43579900680896,
           "level_type": "resistance",
           "touch_count": 5,
-          "last_touch": "2026-12-01T19:45:00+00:00",
+          "last_touch": "2026-12-16T14:30:00+00:00",
+          "in_hvn": false,
+          "score": 17.0
+        },
+        {
+          "price": 228.35982235625252,
+          "level_type": "support",
+          "touch_count": 4,
+          "last_touch": "2026-12-16T16:00:00+00:00",
           "in_hvn": true,
-          "score": 18.721327026671382
+          "score": 16.0
         },
         {
           "price": 222.31079968719607,
@@ -3168,56 +3440,32 @@
           "score": 14.0
         },
         {
-          "price": 238.3682691517866,
+          "price": 249.44269439827804,
           "level_type": "resistance",
           "touch_count": 4,
-          "last_touch": "2026-12-11T16:15:00+00:00",
+          "last_touch": "2026-12-10T14:30:00+00:00",
           "in_hvn": false,
-          "score": 14.0
-        },
-        {
-          "price": 228.42503657902554,
-          "level_type": "support",
-          "touch_count": 3,
-          "last_touch": "2026-12-14T18:00:00+00:00",
-          "in_hvn": true,
-          "score": 13.0
+          "score": 13.963395796748822
         }
       ]
     },
     {
       "symbol": "ZS",
-      "current_price": 258.68,
-      "nearest_support": 255.95237529467232,
-      "nearest_resist": 260.02358930691025,
-      "pct_to_support": 0.010656766526145462,
-      "pct_to_resist": 0.00516718237176699,
+      "current_price": 262.92,
+      "nearest_support": 258.0568820714547,
+      "nearest_resist": 265.4678322534565,
+      "pct_to_support": 0.018845139449521573,
+      "pct_to_resist": 0.009597517830423702,
       "signal": "CALL_ZONE",
-      "suggested_strike": 265.0,
+      "suggested_strike": 270.0,
       "levels": [
         {
-          "price": 260.02358930691025,
-          "level_type": "resistance",
-          "touch_count": 6,
-          "last_touch": "2026-12-01T19:45:00+00:00",
-          "in_hvn": true,
-          "score": 21.721327025104713
-        },
-        {
-          "price": 262.0974451260424,
-          "level_type": "resistance",
-          "touch_count": 5,
-          "last_touch": "2026-12-15T17:30:00+00:00",
-          "in_hvn": true,
-          "score": 19.0
-        },
-        {
-          "price": 255.95237529467232,
+          "price": 255.8176061169663,
           "level_type": "support",
-          "touch_count": 5,
-          "last_touch": "2026-12-14T18:00:00+00:00",
+          "touch_count": 6,
+          "last_touch": "2026-12-16T16:00:00+00:00",
           "in_hvn": false,
-          "score": 17.0
+          "score": 20.0
         },
         {
           "price": 199.73712144357458,
@@ -3225,34 +3473,50 @@
           "touch_count": 4,
           "last_touch": "2026-11-09T19:15:00+00:00",
           "in_hvn": false,
-          "score": 13.080720964498653
+          "score": 13.067335189047474
         },
         {
-          "price": 234.5144554739637,
+          "price": 258.0568820714547,
           "level_type": "support",
-          "touch_count": 4,
-          "last_touch": "2026-10-30T17:00:00+00:00",
-          "in_hvn": false,
-          "score": 12.78708460086229
+          "touch_count": 3,
+          "last_touch": "2026-12-15T20:45:00+00:00",
+          "in_hvn": true,
+          "score": 13.0
         },
         {
-          "price": 266.28613808903464,
+          "price": 265.4678322534565,
           "level_type": "resistance",
           "touch_count": 3,
-          "last_touch": "2026-12-11T16:30:00+00:00",
+          "last_touch": "2026-12-16T15:00:00+00:00",
           "in_hvn": false,
           "score": 11.0
+        },
+        {
+          "price": 277.9517088791849,
+          "level_type": "resistance",
+          "touch_count": 3,
+          "last_touch": "2026-12-10T14:30:00+00:00",
+          "in_hvn": false,
+          "score": 10.963395795108081
+        },
+        {
+          "price": 267.00025874711923,
+          "level_type": "resistance",
+          "touch_count": 2,
+          "last_touch": "2026-12-11T16:30:00+00:00",
+          "in_hvn": false,
+          "score": 7.994910946623232
         }
       ]
     },
     {
       "symbol": "PANW",
-      "current_price": 439.64,
+      "current_price": 455.0,
       "nearest_support": 350.9137131418003,
       "nearest_resist": 455.2293576263862,
-      "pct_to_support": 0.2528436009633695,
-      "pct_to_resist": 0.03424506211038494,
-      "signal": "NEUTRAL",
+      "pct_to_support": 0.29661504512404047,
+      "pct_to_resist": 0.0005038287240131274,
+      "signal": "CALL_ZONE",
       "suggested_strike": 460.0,
       "levels": [
         {
@@ -3261,7 +3525,7 @@
           "touch_count": 8,
           "last_touch": "2026-11-24T15:00:00+00:00",
           "in_hvn": false,
-          "score": 25.511933084299326
+          "score": 25.498547308850167
         },
         {
           "price": 315.356345583787,
@@ -3269,7 +3533,7 @@
           "touch_count": 6,
           "last_touch": "2026-11-13T16:15:00+00:00",
           "in_hvn": false,
-          "score": 19.19344823581448
+          "score": 19.18006246036532
         },
         {
           "price": 350.9137131418003,
@@ -3277,7 +3541,7 @@
           "touch_count": 5,
           "last_touch": "2026-11-23T16:00:00+00:00",
           "in_hvn": true,
-          "score": 18.48405429642054
+          "score": 18.47066852097138
         },
         {
           "price": 473.83095983289957,
@@ -3285,7 +3549,15 @@
           "touch_count": 4,
           "last_touch": "2026-12-08T20:45:00+00:00",
           "in_hvn": false,
-          "score": 13.926175508541752
+          "score": 13.912789733092593
+        },
+        {
+          "price": 458.8974664762851,
+          "level_type": "resistance",
+          "touch_count": 2,
+          "last_touch": "2026-12-16T15:00:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
         },
         {
           "price": 455.2293576263862,
@@ -3293,17 +3565,17 @@
           "touch_count": 2,
           "last_touch": "2026-12-10T16:30:00+00:00",
           "in_hvn": false,
-          "score": 7.979205811572054
+          "score": 7.965820036122896
         }
       ]
     },
     {
       "symbol": "HOOD",
-      "current_price": 64.16,
-      "nearest_support": 61.30674928745929,
+      "current_price": 64.27,
+      "nearest_support": 62.920536269493475,
       "nearest_resist": 69.02952013845186,
-      "pct_to_support": 0.04654056438651133,
-      "pct_to_resist": 0.0705425755341354,
+      "pct_to_support": 0.021447111078752804,
+      "pct_to_resist": 0.0689490543886983,
       "signal": "NEUTRAL",
       "suggested_strike": 70.0,
       "levels": [
@@ -3313,7 +3585,7 @@
           "touch_count": 5,
           "last_touch": "2026-12-10T14:30:00+00:00",
           "in_hvn": true,
-          "score": 18.976781567460268
+          "score": 18.96339579220404
         },
         {
           "price": 69.74692224885241,
@@ -3321,7 +3593,7 @@
           "touch_count": 4,
           "last_touch": "2026-12-08T18:15:00+00:00",
           "in_hvn": true,
-          "score": 15.923145203823905
+          "score": 15.909759428567677
         },
         {
           "price": 69.02952013845186,
@@ -3329,7 +3601,15 @@
           "touch_count": 4,
           "last_touch": "2026-12-07T18:30:00+00:00",
           "in_hvn": true,
-          "score": 15.894357325036028
+          "score": 15.880971549779797
+        },
+        {
+          "price": 62.920536269493475,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-16T18:30:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
         },
         {
           "price": 61.30674928745929,
@@ -3337,18 +3617,18 @@
           "touch_count": 2,
           "last_touch": "2026-11-25T16:30:00+00:00",
           "in_hvn": false,
-          "score": 7.542842173520875
+          "score": 7.529456398264647
         }
       ]
     },
     {
       "symbol": "RBLX",
-      "current_price": 71.61,
+      "current_price": 70.1,
       "nearest_support": 56.33763243950295,
       "nearest_resist": 71.84317190775683,
-      "pct_to_support": 0.27108642836379365,
-      "pct_to_resist": 0.003245568111277271,
-      "signal": "CALL_ZONE",
+      "pct_to_support": 0.24428374009638218,
+      "pct_to_resist": 0.02426357107387993,
+      "signal": "NEUTRAL",
       "suggested_strike": 72.0,
       "levels": [
         {
@@ -3357,7 +3637,7 @@
           "touch_count": 4,
           "last_touch": "2026-11-20T21:00:00+00:00",
           "in_hvn": true,
-          "score": 15.402842171844444
+          "score": 15.389456396664983
         },
         {
           "price": 52.202758080276126,
@@ -3365,7 +3645,7 @@
           "touch_count": 4,
           "last_touch": "2026-10-29T13:30:00+00:00",
           "in_hvn": true,
-          "score": 14.753751262753536
+          "score": 14.740365487574074
         },
         {
           "price": 56.33763243950295,
@@ -3373,7 +3653,7 @@
           "touch_count": 4,
           "last_touch": "2026-12-03T18:00:00+00:00",
           "in_hvn": false,
-          "score": 13.777387626389899
+          "score": 13.764001851210438
         },
         {
           "price": 71.84317190775683,
@@ -3395,11 +3675,11 @@
     },
     {
       "symbol": "RDW",
-      "current_price": 5.84,
-      "nearest_support": null,
+      "current_price": 5.665,
+      "nearest_support": 5.512510704874836,
       "nearest_resist": 7.160528437724982,
-      "pct_to_support": null,
-      "pct_to_resist": 0.18441773525649674,
+      "pct_to_support": 0.027662403447183282,
+      "pct_to_resist": 0.2088572722993243,
       "signal": "NEUTRAL",
       "suggested_strike": 7.5,
       "levels": [
@@ -3409,7 +3689,7 @@
           "touch_count": 6,
           "last_touch": "2026-12-10T15:00:00+00:00",
           "in_hvn": false,
-          "score": 19.97738762488754
+          "score": 19.964001849707408
         },
         {
           "price": 8.212889358198805,
@@ -3417,7 +3697,7 @@
           "touch_count": 5,
           "last_touch": "2026-11-12T20:15:00+00:00",
           "in_hvn": false,
-          "score": 16.169205806705722
+          "score": 16.15582003152559
         },
         {
           "price": 8.6322209124948,
@@ -3425,27 +3705,51 @@
           "touch_count": 5,
           "last_touch": "2026-11-11T17:30:00+00:00",
           "in_hvn": false,
-          "score": 16.13678156428148
+          "score": 16.123395789101348
+        },
+        {
+          "price": 5.512510704874836,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-16T18:15:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
         }
       ]
     },
     {
       "symbol": "RKLB",
-      "current_price": 56.17,
+      "current_price": 54.57,
       "nearest_support": 53.56019625023753,
-      "nearest_resist": 56.33462555198715,
-      "pct_to_support": 0.04872655315841745,
-      "pct_to_resist": 0.002922280043118938,
+      "nearest_resist": 55.07168341045202,
+      "pct_to_support": 0.018853623034624158,
+      "pct_to_resist": 0.009109643638690787,
       "signal": "CALL_ZONE",
-      "suggested_strike": 57.0,
+      "suggested_strike": 56.0,
       "levels": [
+        {
+          "price": 55.07168341045202,
+          "level_type": "resistance",
+          "touch_count": 7,
+          "last_touch": "2026-11-30T17:45:00+00:00",
+          "in_hvn": false,
+          "score": 22.676426090600675
+        },
         {
           "price": 53.56019625023753,
           "level_type": "support",
           "touch_count": 6,
           "last_touch": "2026-12-07T18:00:00+00:00",
+          "in_hvn": true,
+          "score": 21.880365484540068
+        },
+        {
+          "price": 50.540209600202466,
+          "level_type": "support",
+          "touch_count": 6,
+          "last_touch": "2026-12-16T17:45:00+00:00",
           "in_hvn": false,
-          "score": 19.893751259709763
+          "score": 20.0
         },
         {
           "price": 59.58216579285686,
@@ -3453,15 +3757,7 @@
           "touch_count": 5,
           "last_touch": "2026-12-10T15:00:00+00:00",
           "in_hvn": false,
-          "score": 16.97738762334613
-        },
-        {
-          "price": 50.54185045409666,
-          "level_type": "support",
-          "touch_count": 5,
-          "last_touch": "2026-11-19T17:00:00+00:00",
-          "in_hvn": false,
-          "score": 16.36890277486128
+          "score": 16.96400184817643
         },
         {
           "price": 56.33462555198715,
@@ -3469,7 +3765,7 @@
           "touch_count": 4,
           "last_touch": "2026-12-11T18:30:00+00:00",
           "in_hvn": false,
-          "score": 14.0
+          "score": 13.997335181509765
         },
         {
           "price": 52.87297633424981,
@@ -3477,35 +3773,35 @@
           "touch_count": 4,
           "last_touch": "2026-12-07T14:30:00+00:00",
           "in_hvn": false,
-          "score": 13.88950883546734
-        },
-        {
-          "price": 57.30099917689979,
-          "level_type": "resistance",
-          "touch_count": 3,
-          "last_touch": "2026-12-14T16:15:00+00:00",
-          "in_hvn": true,
-          "score": 13.0
+          "score": 13.876123060297644
         }
       ]
     },
     {
       "symbol": "PL",
-      "current_price": 11.83,
+      "current_price": 11.835,
       "nearest_support": 11.521918193506911,
-      "nearest_resist": 11.84717729842759,
-      "pct_to_support": 0.026738760102176906,
-      "pct_to_resist": 0.0014499064203141673,
+      "nearest_resist": 11.852108725951442,
+      "pct_to_support": 0.027172715622084908,
+      "pct_to_resist": 0.0014435174657130986,
       "signal": "CALL_ZONE",
       "suggested_strike": 12.0,
       "levels": [
+        {
+          "price": 11.852108725951442,
+          "level_type": "resistance",
+          "touch_count": 4,
+          "last_touch": "2026-12-16T14:30:00+00:00",
+          "in_hvn": true,
+          "score": 16.0
+        },
         {
           "price": 13.016492921903465,
           "level_type": "resistance",
           "touch_count": 4,
           "last_touch": "2026-12-10T15:30:00+00:00",
           "in_hvn": false,
-          "score": 13.977993682303703
+          "score": 13.964607907220875
         },
         {
           "price": 14.342585598438204,
@@ -3513,15 +3809,23 @@
           "touch_count": 4,
           "last_touch": "2026-11-12T17:45:00+00:00",
           "in_hvn": false,
-          "score": 13.166175500485522
+          "score": 13.152789725402693
         },
         {
-          "price": 11.84717729842759,
-          "level_type": "resistance",
+          "price": 11.223544651642785,
+          "level_type": "support",
           "touch_count": 3,
-          "last_touch": "2026-12-11T18:30:00+00:00",
+          "last_touch": "2026-12-16T16:15:00+00:00",
+          "in_hvn": false,
+          "score": 11.0
+        },
+        {
+          "price": 11.31093406001884,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-16T18:15:00+00:00",
           "in_hvn": true,
-          "score": 13.0
+          "score": 10.0
         },
         {
           "price": 11.521918193506911,
@@ -3530,32 +3834,16 @@
           "last_touch": "2026-12-15T15:00:00+00:00",
           "in_hvn": false,
           "score": 8.0
-        },
-        {
-          "price": 9.71878514780101,
-          "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-12-10T21:00:00+00:00",
-          "in_hvn": false,
-          "score": 7.984660348970371
-        },
-        {
-          "price": 11.214413583025719,
-          "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-12-09T17:45:00+00:00",
-          "in_hvn": false,
-          "score": 7.9516300459400675
         }
       ]
     },
     {
       "symbol": "ASTS",
-      "current_price": 22.96,
+      "current_price": 23.12,
       "nearest_support": 22.724505860660354,
       "nearest_resist": 27.32100078561123,
-      "pct_to_support": 0.010363003745103364,
-      "pct_to_resist": 0.15962082867432792,
+      "pct_to_support": 0.017403860914058794,
+      "pct_to_resist": 0.15376452782885283,
       "signal": "NEUTRAL",
       "suggested_strike": 28.0,
       "levels": [
@@ -3564,16 +3852,8 @@
           "level_type": "support",
           "touch_count": 4,
           "last_touch": "2026-12-15T19:30:00+00:00",
-          "in_hvn": true,
-          "score": 16.0
-        },
-        {
-          "price": 30.369028191978597,
-          "level_type": "resistance",
-          "touch_count": 3,
-          "last_touch": "2026-12-02T16:00:00+00:00",
-          "in_hvn": true,
-          "score": 12.74587246866532
+          "in_hvn": false,
+          "score": 14.0
         },
         {
           "price": 22.532736072995913,
@@ -3589,7 +3869,15 @@
           "touch_count": 3,
           "last_touch": "2026-12-10T14:30:00+00:00",
           "in_hvn": false,
-          "score": 10.97678155957441
+          "score": 10.96339578439899
+        },
+        {
+          "price": 30.369028191978597,
+          "level_type": "resistance",
+          "touch_count": 3,
+          "last_touch": "2026-12-02T16:00:00+00:00",
+          "in_hvn": false,
+          "score": 10.7324866934899
         },
         {
           "price": 36.83948748283223,
@@ -3597,18 +3885,18 @@
           "touch_count": 3,
           "last_touch": "2026-11-11T17:30:00+00:00",
           "in_hvn": false,
-          "score": 10.13678155957441
+          "score": 10.12339578439899
         }
       ]
     },
     {
       "symbol": "LUNR",
-      "current_price": 8.71,
-      "nearest_support": 8.656233564613014,
+      "current_price": 8.62,
+      "nearest_support": null,
       "nearest_resist": 9.958321431686365,
-      "pct_to_support": 0.0062112967476738975,
-      "pct_to_resist": 0.12535460320795955,
-      "signal": "BUY_ZONE",
+      "pct_to_support": null,
+      "pct_to_resist": 0.13439227091304393,
+      "signal": "NEUTRAL",
       "suggested_strike": 10.0,
       "levels": [
         {
@@ -3617,7 +3905,7 @@
           "touch_count": 6,
           "last_touch": "2026-11-19T14:30:00+00:00",
           "in_hvn": false,
-          "score": 19.365872466514478
+          "score": 19.352486691936363
         },
         {
           "price": 9.958321431686365,
@@ -3625,7 +3913,7 @@
           "touch_count": 3,
           "last_touch": "2026-12-08T14:30:00+00:00",
           "in_hvn": true,
-          "score": 12.91859973924175
+          "score": 12.905213964663636
         },
         {
           "price": 11.643496822601639,
@@ -3633,26 +3921,18 @@
           "touch_count": 3,
           "last_touch": "2026-12-03T16:45:00+00:00",
           "in_hvn": false,
-          "score": 10.775872466514478
-        },
-        {
-          "price": 8.656233564613014,
-          "level_type": "support",
-          "touch_count": 2,
-          "last_touch": "2026-12-15T19:45:00+00:00",
-          "in_hvn": false,
-          "score": 8.0
+          "score": 10.762486691936363
         }
       ]
     },
     {
       "symbol": "NEE",
-      "current_price": 79.21,
-      "nearest_support": 78.05900286009859,
+      "current_price": 80.09,
+      "nearest_support": 79.99152866576519,
       "nearest_resist": 84.98832706663721,
-      "pct_to_support": 0.014745219612454995,
-      "pct_to_resist": 0.0679896553571007,
-      "signal": "NEUTRAL",
+      "pct_to_support": 0.001231022032923839,
+      "pct_to_resist": 0.05763529223015006,
+      "signal": "BUY_ZONE",
       "suggested_strike": 85.0,
       "levels": [
         {
@@ -3661,7 +3941,7 @@
           "touch_count": 16,
           "last_touch": "2026-12-09T20:45:00+00:00",
           "in_hvn": true,
-          "score": 51.955266404305384
+          "score": 51.94188062980135
         },
         {
           "price": 87.7257026577522,
@@ -3669,7 +3949,7 @@
           "touch_count": 8,
           "last_touch": "2026-12-07T14:30:00+00:00",
           "in_hvn": false,
-          "score": 25.88950882854781
+          "score": 25.87612305404377
         },
         {
           "price": 85.77400012492082,
@@ -3677,7 +3957,7 @@
           "touch_count": 7,
           "last_touch": "2026-12-08T20:45:00+00:00",
           "in_hvn": false,
-          "score": 22.92617549521448
+          "score": 22.91278972071044
         },
         {
           "price": 78.05900286009859,
@@ -3685,17 +3965,33 @@
           "touch_count": 4,
           "last_touch": "2026-10-21T19:45:00+00:00",
           "in_hvn": false,
-          "score": 12.528599737638721
+          "score": 12.51521396313468
+        },
+        {
+          "price": 78.74088774904753,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-16T14:30:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
+        },
+        {
+          "price": 79.99152866576519,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-14T18:00:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
         }
       ]
     },
     {
       "symbol": "D",
-      "current_price": 62.83,
-      "nearest_support": 62.20993229359652,
+      "current_price": 63.475,
+      "nearest_support": 62.914187061278696,
       "nearest_resist": 67.77070262320136,
-      "pct_to_support": 0.009967342569625342,
-      "pct_to_resist": 0.07290322266055284,
+      "pct_to_support": 0.008913934438588091,
+      "pct_to_resist": 0.06338583572144817,
       "signal": "BUY_ZONE",
       "suggested_strike": 68.0,
       "levels": [
@@ -3705,7 +4001,7 @@
           "touch_count": 13,
           "last_touch": "2026-12-09T20:45:00+00:00",
           "in_hvn": false,
-          "score": 40.95526640270067
+          "score": 40.941880628179796
         },
         {
           "price": 68.32339129543442,
@@ -3713,7 +4009,7 @@
           "touch_count": 11,
           "last_touch": "2026-12-08T19:00:00+00:00",
           "in_hvn": false,
-          "score": 34.92405428148855
+          "score": 34.910668506967674
         },
         {
           "price": 68.9420260545046,
@@ -3721,26 +4017,34 @@
           "touch_count": 6,
           "last_touch": "2026-12-07T20:45:00+00:00",
           "in_hvn": false,
-          "score": 19.897084584518854
+          "score": 19.88369880999798
         },
         {
-          "price": 62.20993229359652,
+          "price": 62.21466427990236,
           "level_type": "support",
-          "touch_count": 4,
-          "last_touch": "2026-10-21T19:45:00+00:00",
+          "touch_count": 5,
+          "last_touch": "2026-12-16T14:30:00+00:00",
           "in_hvn": false,
-          "score": 12.528599736034007
+          "score": 17.0
+        },
+        {
+          "price": 62.914187061278696,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-15T17:15:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
         }
       ]
     },
     {
       "symbol": "FTEC",
-      "current_price": 236.66,
-      "nearest_support": null,
+      "current_price": 243.155,
+      "nearest_support": 242.09589211618257,
       "nearest_resist": 247.1934306569343,
-      "pct_to_support": null,
-      "pct_to_resist": 0.04261209785770182,
-      "signal": "NEUTRAL",
+      "pct_to_support": 0.00437474537283418,
+      "pct_to_resist": 0.016337127755385285,
+      "signal": "BUY_ZONE",
       "suggested_strike": 250.0,
       "levels": [
         {
@@ -3749,7 +4053,7 @@
           "touch_count": 3,
           "last_touch": "2026-11-23T15:30:00+00:00",
           "in_hvn": true,
-          "score": 12.483448219219865
+          "score": 12.470062444839057
         },
         {
           "price": 254.72359026369165,
@@ -3757,7 +4061,7 @@
           "touch_count": 3,
           "last_touch": "2026-11-30T18:15:00+00:00",
           "in_hvn": false,
-          "score": 10.690417916189562
+          "score": 10.677032141808754
         },
         {
           "price": 247.1934306569343,
@@ -3766,18 +4070,34 @@
           "last_touch": "2026-12-14T14:45:00+00:00",
           "in_hvn": true,
           "score": 10.0
+        },
+        {
+          "price": 237.2992836676218,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-15T20:45:00+00:00",
+          "in_hvn": false,
+          "score": 8.0
+        },
+        {
+          "price": 242.09589211618257,
+          "level_type": "support",
+          "touch_count": 2,
+          "last_touch": "2026-12-11T20:15:00+00:00",
+          "in_hvn": false,
+          "score": 7.999456384232997
         }
       ]
     },
     {
       "symbol": "IBM",
-      "current_price": 265.73,
+      "current_price": 267.805,
       "nearest_support": 248.61640399031936,
-      "nearest_resist": 274.36433262173426,
-      "pct_to_support": 0.06883534527491209,
-      "pct_to_resist": 0.03147031736679267,
-      "signal": "NEUTRAL",
-      "suggested_strike": 275.0,
+      "nearest_resist": 269.8339853595255,
+      "pct_to_support": 0.07718153630131268,
+      "pct_to_resist": 0.0075193840272643805,
+      "signal": "CALL_ZONE",
+      "suggested_strike": 270.0,
       "levels": [
         {
           "price": 244.11374041755704,
@@ -3785,7 +4105,7 @@
           "touch_count": 13,
           "last_touch": "2026-12-01T20:15:00+00:00",
           "in_hvn": false,
-          "score": 40.721933066457574
+          "score": 40.70854729204613
         },
         {
           "price": 248.61640399031936,
@@ -3793,7 +4113,7 @@
           "touch_count": 7,
           "last_touch": "2026-11-03T20:00:00+00:00",
           "in_hvn": true,
-          "score": 23.90708458160909
+          "score": 23.893698807197644
         },
         {
           "price": 246.53991675889515,
@@ -3801,7 +4121,7 @@
           "touch_count": 6,
           "last_touch": "2026-11-30T15:00:00+00:00",
           "in_hvn": true,
-          "score": 21.686478521003032
+          "score": 21.673092746591582
         },
         {
           "price": 279.3504585167535,
@@ -3809,7 +4129,7 @@
           "touch_count": 4,
           "last_touch": "2026-12-08T14:45:00+00:00",
           "in_hvn": false,
-          "score": 13.918902763427273
+          "score": 13.905516989015824
         },
         {
           "price": 274.36433262173426,
@@ -3820,22 +4140,22 @@
           "score": 11.0
         },
         {
-          "price": 290.00804066372086,
+          "price": 269.8339853595255,
           "level_type": "resistance",
           "touch_count": 2,
-          "last_touch": "2026-12-10T14:45:00+00:00",
+          "last_touch": "2026-12-16T16:45:00+00:00",
           "in_hvn": false,
-          "score": 7.977084581609091
+          "score": 8.0
         }
       ]
     },
     {
       "symbol": "VHT",
-      "current_price": 328.0,
+      "current_price": 328.06,
       "nearest_support": 327.87198324022347,
       "nearest_resist": 332.81220854922276,
-      "pct_to_support": 0.0003904473889821012,
-      "pct_to_resist": 0.014459230838315346,
+      "pct_to_support": 0.0005734456415532633,
+      "pct_to_resist": 0.014278948990297958,
       "signal": "BUY_ZONE",
       "suggested_strike": 335.0,
       "levels": [
@@ -3845,7 +4165,7 @@
           "touch_count": 18,
           "last_touch": "2026-12-09T20:45:00+00:00",
           "in_hvn": true,
-          "score": 57.95526639824007
+          "score": 57.94188062380741
         },
         {
           "price": 348.72862101439523,
@@ -3853,7 +4173,7 @@
           "touch_count": 7,
           "last_touch": "2026-11-16T14:30:00+00:00",
           "in_hvn": false,
-          "score": 22.2785997315734
+          "score": 22.26521395714074
         },
         {
           "price": 332.81220854922276,
@@ -3877,7 +4197,7 @@
           "touch_count": 3,
           "last_touch": "2026-11-20T20:45:00+00:00",
           "in_hvn": false,
-          "score": 10.402539125512796
+          "score": 10.389153351080134
         }
       ]
     }
