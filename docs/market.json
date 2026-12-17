@@ -1,90 +1,90 @@
 {
-  "fetched_at": "2026-12-17T17:25:38.736664+00:00",
+  "fetched_at": "2026-12-17T21:24:42.143203+00:00",
   "oil": [
     {
       "symbol": "CL=F",
       "label": "WTI crude",
-      "price": 80.92,
+      "price": 80.66,
       "prev_close": 77.94,
-      "change": 2.980000000000004,
-      "change_pct": 3.8234539389273854,
-      "as_of": "2026-12-17T17:14:57+00:00"
+      "change": 2.719999999999999,
+      "change_pct": 3.4898639979471375,
+      "as_of": "2026-12-17T21:12:58+00:00"
     },
     {
       "symbol": "BZ=F",
       "label": "Brent crude",
-      "price": 87.37,
+      "price": 87.5,
       "prev_close": 84.6,
-      "change": 2.7700000000000102,
-      "change_pct": 3.27423167848701,
-      "as_of": "2026-12-17T17:14:45+00:00"
+      "change": 2.9000000000000057,
+      "change_pct": 3.4278959810874774,
+      "as_of": "2026-12-17T21:12:33+00:00"
     }
   ],
   "voo": {
     "symbol": "VOO",
     "label": "VOO (S&P 500)",
-    "price": 657.48,
+    "price": 661.04,
     "prev_close": 639.83,
-    "change": 17.649999999999977,
-    "change_pct": 2.7585452385789937,
-    "as_of": "2026-12-17T17:24:56+00:00"
+    "change": 21.209999999999923,
+    "change_pct": 3.3149430317427946,
+    "as_of": "2026-12-17T21:00:00+00:00"
   },
   "yield_10y_intraday": {
     "symbol": "^TNX",
     "label": "10Y (intraday)",
-    "price": 4.975,
+    "price": 4.971,
     "prev_close": 4.895,
-    "change": 0.08000000000000007,
-    "change_pct": 1.6343207354443323,
-    "as_of": "2026-12-17T17:09:55+00:00"
+    "change": 0.07600000000000051,
+    "change_pct": 1.552604698672125,
+    "as_of": "2026-12-17T19:59:55+00:00"
   },
   "treasury": {
-    "as_of": "2026-12-16",
-    "prior_as_of": "2026-12-15",
+    "as_of": "2026-12-17",
+    "prior_as_of": "2026-12-16",
     "curve": [
       {
         "maturity": "3M",
-        "rate": 4.39,
+        "rate": 4.4,
         "prior": 4.39,
-        "change_bp": 0.0
+        "change_bp": 1.0
       },
       {
         "maturity": "2Y",
-        "rate": 4.71,
-        "prior": 4.67,
-        "change_bp": 4.0
+        "rate": 4.81,
+        "prior": 4.71,
+        "change_bp": 10.0
       },
       {
         "maturity": "5Y",
-        "rate": 4.73,
-        "prior": 4.66,
-        "change_bp": 7.0
+        "rate": 4.82,
+        "prior": 4.73,
+        "change_bp": 9.0
       },
       {
         "maturity": "10Y",
-        "rate": 4.9,
-        "prior": 4.84,
-        "change_bp": 6.0
+        "rate": 4.99,
+        "prior": 4.9,
+        "change_bp": 9.0
       },
       {
         "maturity": "30Y",
-        "rate": 5.3,
-        "prior": 5.24,
-        "change_bp": 6.0
+        "rate": 5.38,
+        "prior": 5.3,
+        "change_bp": 8.0
       }
     ],
-    "spread_2s10s_bp": 19.0
+    "spread_2s10s_bp": 18.0
   },
   "signal": {
     "state": "NEUTRAL",
     "score": 0,
     "wti_20d_pct": null,
-    "y10_20d_bp": -19.99999999999993,
+    "y10_20d_bp": -8.000000000000007,
     "components": [
       {
         "name": "10Y momentum",
         "points": 0,
-        "note": "10Y -20 bp in 20d (inside +/-30 bp)"
+        "note": "10Y -8 bp in 20d (inside +/-30 bp)"
       },
       {
         "name": "Oil + rates",
@@ -93,7 +93,7 @@
       }
     ],
     "as_of": {
-      "y10": "2026-12-16",
+      "y10": "2026-12-17",
       "wti": null
     },
     "calibration": {
