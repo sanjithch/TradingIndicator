@@ -1,32 +1,32 @@
 {
-  "fetched_at": "2026-12-18T21:15:42.880302+00:00",
+  "fetched_at": "2026-12-19T00:45:39.589069+00:00",
   "oil": [
     {
       "symbol": "CL=F",
       "label": "WTI crude",
-      "price": 80.97,
+      "price": 81.05,
       "prev_close": 80.91,
-      "change": 0.060000000000002274,
-      "change_pct": 0.07415647015202358,
-      "as_of": "2026-12-18T21:04:43+00:00"
+      "change": 0.14000000000000057,
+      "change_pct": 0.17303176368804915,
+      "as_of": "2026-12-18T21:59:53+00:00"
     },
     {
       "symbol": "BZ=F",
       "label": "Brent crude",
-      "price": 88.11,
+      "price": 88.23,
       "prev_close": 87.71,
-      "change": 0.4000000000000057,
-      "change_pct": 0.4560483411241657,
-      "as_of": "2026-12-18T21:04:00+00:00"
+      "change": 0.5200000000000102,
+      "change_pct": 0.5928628434614186,
+      "as_of": "2026-12-18T21:59:30+00:00"
     }
   ],
   "voo": {
     "symbol": "VOO",
     "label": "VOO (S&P 500)",
-    "price": 670.77,
+    "price": 670.7,
     "prev_close": 660.95,
-    "change": 9.819999999999936,
-    "change_pct": 1.4857402224071317,
+    "change": 9.75,
+    "change_pct": 1.4751494061578032,
     "as_of": "2026-12-18T21:00:00+00:00"
   },
   "yield_10y_intraday": {
@@ -134,6 +134,6 @@
     }
   },
   "errors": [
-    "fred_wti: GET failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2026-08-20: The read operation timed out"
+    "fred_wti: GET failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2026-08-21: The read operation timed out"
   ]
 }
