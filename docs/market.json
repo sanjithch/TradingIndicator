@@ -1,33 +1,33 @@
 {
-  "fetched_at": "2026-12-21T20:33:10.890311+00:00",
+  "fetched_at": "2026-12-22T02:28:48.565204+00:00",
   "oil": [
     {
       "symbol": "CL=F",
       "label": "WTI crude",
-      "price": 81.62,
-      "prev_close": 80.69,
-      "change": 0.9300000000000068,
-      "change_pct": 1.1525591770975423,
-      "as_of": "2026-12-21T20:22:24+00:00"
+      "price": 81.43,
+      "prev_close": 81.67,
+      "change": -0.23999999999999488,
+      "change_pct": -0.29386555650789137,
+      "as_of": "2026-12-22T02:17:53+00:00"
     },
     {
       "symbol": "BZ=F",
       "label": "Brent crude",
-      "price": 88.6,
-      "prev_close": 87.8,
-      "change": 0.7999999999999972,
-      "change_pct": 0.9111617312072862,
-      "as_of": "2026-12-21T20:22:21+00:00"
+      "price": 88.41,
+      "prev_close": 88.59,
+      "change": -0.18000000000000682,
+      "change_pct": -0.2031832035218499,
+      "as_of": "2026-12-22T02:15:10+00:00"
     }
   ],
   "voo": {
     "symbol": "VOO",
     "label": "VOO (S&P 500)",
-    "price": 672.02,
+    "price": 672.5,
     "prev_close": 668.656,
-    "change": 3.3640000000000327,
-    "change_pct": 0.5030987533200978,
-    "as_of": "2026-12-21T20:32:26+00:00"
+    "change": 3.844000000000051,
+    "change_pct": 0.5748845445191625,
+    "as_of": "2026-12-21T21:00:00+00:00"
   },
   "yield_10y_intraday": {
     "symbol": "^TNX",
@@ -39,52 +39,52 @@
     "as_of": "2026-12-21T19:59:52+00:00"
   },
   "treasury": {
-    "as_of": "2026-12-18",
-    "prior_as_of": "2026-12-17",
+    "as_of": "2026-12-21",
+    "prior_as_of": "2026-12-18",
     "curve": [
       {
         "maturity": "3M",
-        "rate": 4.42,
-        "prior": 4.4,
-        "change_bp": 2.0
+        "rate": 4.45,
+        "prior": 4.42,
+        "change_bp": 3.0
       },
       {
         "maturity": "2Y",
-        "rate": 4.81,
+        "rate": 4.86,
         "prior": 4.81,
-        "change_bp": 0.0
+        "change_bp": 5.0
       },
       {
         "maturity": "5Y",
-        "rate": 4.82,
+        "rate": 4.86,
         "prior": 4.82,
-        "change_bp": 0.0
+        "change_bp": 4.0
       },
       {
         "maturity": "10Y",
-        "rate": 4.98,
-        "prior": 4.99,
-        "change_bp": -1.0
+        "rate": 5.02,
+        "prior": 4.98,
+        "change_bp": 4.0
       },
       {
         "maturity": "30Y",
-        "rate": 5.37,
-        "prior": 5.38,
-        "change_bp": -1.0
+        "rate": 5.41,
+        "prior": 5.37,
+        "change_bp": 4.0
       }
     ],
-    "spread_2s10s_bp": 17.0
+    "spread_2s10s_bp": 16.0
   },
   "signal": {
     "state": "NEUTRAL",
     "score": 0,
     "wti_20d_pct": null,
-    "y10_20d_bp": -5.999999999999961,
+    "y10_20d_bp": 9.999999999999964,
     "components": [
       {
         "name": "10Y momentum",
         "points": 0,
-        "note": "10Y -6 bp in 20d (inside +/-30 bp)"
+        "note": "10Y +10 bp in 20d (inside +/-30 bp)"
       },
       {
         "name": "Oil + rates",
@@ -93,7 +93,7 @@
       }
     ],
     "as_of": {
-      "y10": "2026-12-18",
+      "y10": "2026-12-21",
       "wti": null
     },
     "calibration": {
@@ -134,6 +134,6 @@
     }
   },
   "errors": [
-    "fred_wti: GET failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2026-08-23: The read operation timed out"
+    "fred_wti: GET failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2026-08-24: The read operation timed out"
   ]
 }
