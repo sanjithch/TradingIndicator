@@ -1,42 +1,42 @@
 {
-  "fetched_at": "2026-12-31T19:13:45.511851+00:00",
+  "fetched_at": "2027-01-01T00:50:59.614509+00:00",
   "oil": [
     {
       "symbol": "CL=F",
       "label": "WTI crude",
-      "price": 80.56,
+      "price": 80.64,
       "prev_close": 76.36,
-      "change": 4.200000000000003,
-      "change_pct": 5.500261917234158,
-      "as_of": "2026-12-31T18:04:59+00:00"
+      "change": 4.280000000000001,
+      "change_pct": 5.605028810895758,
+      "as_of": "2026-12-31T21:59:58+00:00"
     },
     {
       "symbol": "BZ=F",
       "label": "Brent crude",
-      "price": 89.49,
+      "price": 90.26,
       "prev_close": 84.32,
-      "change": 5.170000000000002,
-      "change_pct": 6.131404174573057,
-      "as_of": "2026-12-31T18:04:31+00:00"
+      "change": 5.940000000000012,
+      "change_pct": 7.044592030360546,
+      "as_of": "2026-12-31T21:59:50+00:00"
     }
   ],
   "voo": {
     "symbol": "VOO",
     "label": "VOO (S&P 500)",
-    "price": 663.33,
+    "price": 665.01,
     "prev_close": 670.86,
-    "change": -7.529999999999973,
-    "change_pct": -1.1224398533225968,
-    "as_of": "2026-12-31T19:13:04+00:00"
+    "change": -5.850000000000023,
+    "change_pct": -0.8720150254896734,
+    "as_of": "2026-12-31T21:00:00+00:00"
   },
   "yield_10y_intraday": {
     "symbol": "^TNX",
     "label": "10Y (intraday)",
-    "price": 5.206,
+    "price": 5.2,
     "prev_close": 5.056,
-    "change": 0.15000000000000036,
-    "change_pct": 2.9667721518987413,
-    "as_of": "2026-12-31T18:57:54+00:00"
+    "change": 0.14400000000000013,
+    "change_pct": 2.848101265822787,
+    "as_of": "2026-12-31T19:59:54+00:00"
   },
   "treasury": {
     "as_of": "2026-12-30",
@@ -73,7 +73,8 @@
         "change_bp": 1.0
       }
     ],
-    "spread_2s10s_bp": 23.0
+    "spread_2s10s_bp": 23.0,
+    "stale": true
   },
   "signal": {
     "state": "NEUTRAL",
@@ -131,9 +132,11 @@
       },
       "generated_at": "2026-10-12",
       "sources": "VOO adjusted close (Yahoo); WTI spot DCOILWTICO and 10Y DGS10 (FRED)"
-    }
+    },
+    "stale": true
   },
   "errors": [
-    "fred_wti: GET failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2026-09-02: The read operation timed out"
+    "treasury: GET failed for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_yield_curve&field_tdr_date_value=2027&page&_format=csv: HTTP Error 404: Not Found",
+    "fred_wti: GET failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2026-09-03: The read operation timed out"
   ]
 }
